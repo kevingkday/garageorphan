@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-11-29",
   "products": [
     {
       "id": "a2z-typhoon-pro-nacs-to-ccs-adapter",
@@ -361,6 +361,63 @@
       "image": "",
       "imageAlt": "Silicone cap for a NACS EV charger plug",
       "dateAdded": "2026-11-22"
+    },
+    {
+      "id": "parkworld-nema-6-20-to-14-50-ev-adapter-cord",
+      "title": "Parkworld NEMA 6-20 to 14-50 EV Adapter Cord (10 ft)",
+      "badge": "🔌 240V 20A Outlet",
+      "badgeStyle": "brand",
+      "spec": "6-20 to 14-50",
+      "icon": "cord",
+      "summary": "Lets a portable EV charger with a 14-50 plug run from a 240-volt NEMA 6-20 outlet, the kind used for window air conditioners and shop tools in older apartments and townhomes. It is a 20-amp cord, so the car's charge limit has to stay at or below 16 amps.",
+      "features": [
+        "10 ft outdoor cord from a NEMA 6-20 plug to a lighted 14-50 receptacle",
+        "Rated for a 20-amp circuit, so it is not a substitute for a 50-amp outlet"
+      ],
+      "asin": "B07K2K3MTF",
+      "amazonUrl": "https://www.amazon.com/dp/B07K2K3MTF",
+      "affiliateUrl": "https://www.amazon.com/dp/B07K2K3MTF?tag=garageorphan-20",
+      "image": "https://m.media-amazon.com/images/I/612xEZuJ1xL._AC_SL1080_.jpg",
+      "imageAlt": "Parkworld 10 ft NEMA 6-20 to 14-50 EV adapter cord",
+      "dateAdded": "2026-11-29"
+    },
+    {
+      "id": "lenz-nema-6-20-tesla-mobile-connector-adapter",
+      "title": "LENZ NEMA 6-20 Adapter for Tesla Mobile Connector",
+      "badge": "🔌 Tesla 6-20",
+      "badgeStyle": "purple",
+      "spec": "240V / 16A",
+      "icon": "adapter",
+      "summary": "Lets a Tesla Gen 2 or Gen 3 Mobile Connector plug into a 240-volt NEMA 6-20 outlet, a common air-conditioner or tool outlet in older apartments and shared laundry rooms. It is rated 16 amps, and it does not fit a Gen 1 Mobile Connector or a non-Tesla portable charger.",
+      "features": [
+        "14-inch ETL-listed adapter with a thermal sensor that shuts off if it overheats",
+        "For Tesla Gen 2 and Gen 3 Mobile Connectors only, at up to 16A"
+      ],
+      "asin": "B0CPB4SKNX",
+      "amazonUrl": "https://www.amazon.com/dp/B0CPB4SKNX",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CPB4SKNX?tag=garageorphan-20",
+      "image": "https://m.media-amazon.com/images/I/41V-J2FsQ+L._AC_SL1500_.jpg",
+      "imageAlt": "LENZ NEMA 6-20 adapter for a Tesla Mobile Connector",
+      "dateAdded": "2026-11-29"
+    },
+    {
+      "id": "a2z-nacs-to-nacs-extension-16ft",
+      "title": "A2Z EV NACS to NACS Extension Cord (16 ft, 48A)",
+      "badge": "📏 NACS Extra Reach",
+      "badgeStyle": "emerald",
+      "spec": "48A / 16 ft",
+      "icon": "cord",
+      "summary": "Adds 16 feet to a NACS Level 2 cable when a street-parked or shared-lot car sits farther from the wall connector, mobile connector, or destination charger than the cord can reach. The seller rates it at 48 amps for occasional portable use, and it is not a Supercharger cable or a permanent building install.",
+      "features": [
+        "16 ft NACS-to-NACS cord with 6 AWG copper, rated up to 48A at 240V",
+        "Connectors and cable use UL-certified components; the finished extension is not UL Listed"
+      ],
+      "asin": "B0CWJ6YBJ3",
+      "amazonUrl": "https://www.amazon.com/dp/B0CWJ6YBJ3",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CWJ6YBJ3?tag=garageorphan-20",
+      "image": "https://m.media-amazon.com/images/I/51ZbWV60MvL._AC_SL1254_.jpg",
+      "imageAlt": "A2Z 16 ft NACS to NACS Level 2 extension cord",
+      "dateAdded": "2026-11-29"
     }
   ]
 }

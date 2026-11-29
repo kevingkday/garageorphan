@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-11-29",
   "articles": [
     {
-      "title": "Essential Energy gets green light to trial 300 streetlights with built-in EV chargers",
-      "date": "2026-11-20",
+      "title": "Tesla opens a 12-stall Supercharger at a Bunnings in Heatherbrae",
+      "date": "2026-11-28",
       "source": "The Driven",
-      "category": "Curbside Charging",
-      "summary": "Essential Energy, the regional New South Wales power network, has approval to trial 300 streetlights with the charger built into the pole, aimed at towns where many drivers have nowhere off the street to plug in. The trial is paid for by the network and the Australian Renewable Energy Agency rather than household power bills, but it does not start until 2028, and the chargers have to be sold to a private operator or removed when the waiver ends.",
-      "url": "https://thedriven.io/2026/11/20/network-gets-green-light-to-roll-out-300-streetlights-that-double-as-kerbside-ev-chargers/"
-    },
-    {
-      "title": "Brisbane apartment owners can now install EV chargers after Origin retrofit",
-      "date": "2026-11-19",
-      "source": "The Driven",
-      "category": "Apartment Charging",
-      "summary": "Owners at the Urban Edge apartments in Kelvin Grove, Brisbane, can now add a charger in their own parking bay after Origin installed shared cabling and load management, with ARENA covering half of the $700,000 retrofit. The body corporate already approved the work, and each owner pays about $5,000 for their bay, which is the kind of building-wide upgrade apartment and condo residents usually cannot do on their own.",
-      "url": "https://thedriven.io/2026/11/19/brisbane-apartment-owners-can-now-install-ev-chargers-after-origin-retrofit/"
-    },
-    {
-      "title": "In-kerb EV charge points to be trialled in East Lothian",
-      "date": "2026-11-19",
-      "source": "EV Infrastructure News",
-      "category": "Curbside Charging",
-      "summary": "Three chargers built flush into the kerb are now live in East Lothian, Scotland, including one on a residential street, in a trial aimed at the nearly one in three UK households with no driveway. Drivers start a session with the same apps as the council's other chargers, and the partners are measuring whether a flat kerb unit can serve street-parked cars without cluttering the sidewalk.",
-      "url": "https://www.evinfrastructurenews.com/public-charging/in-kerb-ev-charge-points-to-be-trialled-in-east-lothian"
-    },
-    {
-      "title": "Home charger sharing can help bridge the UK's EV divide",
-      "date": "2026-11-19",
-      "source": "Zemo Partnership",
-      "category": "Driveway Sharing",
-      "summary": "Zemo Partnership is urging people with a home charger to share it with neighbours who have no driveway, so those drivers can plug in nearby, often for less than a public charger, while the host earns from a plug that otherwise sits idle. Hosts set the price and accept each booking, and groups including the AA and EVA England say the unused private chargers could help the millions of UK households that cannot install their own.",
-      "url": "https://www.zemo.org.uk/news-events/news,home-charger-sharing-can-help-bridge-the-uks-ev-divide_4877.htm"
-    },
-    {
-      "title": "Chevy, GMC, and Cadillac EV owners can now plug and charge at Electrify America",
-      "date": "2026-11-17",
-      "source": "InsideEVs",
       "category": "Charging Networks",
-      "summary": "Chevy, GMC, and Cadillac drivers enrolled in GM Energy Pass can now start a session at Electrify America by plugging in, with power flowing in about 45 seconds and no separate app at the stall. It is live on GM cars with a CCS port, and GM says NACS-port cars get the same Electrify America feature in early 2027, which matters for apartment and street-parked drivers who do most of their charging in public.",
-      "url": "https://insideevs.com/news/815783/plug-charge-electrify-america-gm/"
+      "summary": "Tesla has switched on 12 Supercharger stalls, each up to 300 kW, at a Bunnings in Heatherbrae, New South Wales, and non-Tesla drivers can use them at $0.63 per kWh, against a Tesla price that starts at $0.45 per kWh. An older Supercharger down the road is still Tesla-only, so the open stalls and the posted non-Tesla price are what matter for drivers who do their fast charging in public.",
+      "url": "https://thedriven.io/2026/11/28/tesla-opens-new-supercharger-site-at-a-bunnings-store-on-key-holiday-route-ahead-of-christmas-rush/"
     },
     {
-      "title": "Ku-ring-gai Council installs 21 kerbside EV charging ports",
-      "date": "2026-11-12",
-      "source": "The Driven",
+      "title": "RAC says only 31 driveway-free EV charger grants were paid in a year",
+      "date": "2026-11-27",
+      "source": "RAC",
       "category": "Curbside Charging",
-      "summary": "Ku-ring-gai Council has switched on 21 new kerbside charging ports across Sydney's north, paid for by a NSW government grant and aimed at residents who have no garage or driveway. Drivers need to bring their own Type 2 cable, and the mayor said the point is to put chargers on the street where people already park so an EV is practical without off-street parking.",
-      "url": "https://thedriven.io/2026/11/12/ku-ring-gai-council-installs-21-kerbside-ev-charging-ports/"
+      "summary": "The RAC says a £500 UK grant for drivers without a driveway paid out just 31 times in the year since July 2026, even though it was meant to help buy a home charger together with a cross-pavement cable channel. A channel still needs council permission, some councils ban them or charge a yearly licence, and the grant ends in March 2027.",
+      "url": "https://media.rac.co.uk/rac-calls-on-government-to-end-electric-vehicle-driveway-divide"
+    },
+    {
+      "title": "NSW strata law will let apartment owners install an EV charger by notice",
+      "date": "2026-11-24",
+      "source": "Bugden Allen",
+      "category": "Right-to-Charge Laws",
+      "summary": "Once new New South Wales strata rules start, an apartment owner can install a prescribed EV charger by giving the strata committee notice, and the committee has three months to object or the request is treated as approved. The provisions are not in force yet, so owners still need the current special-resolution process, but the change is aimed at buildings where a resident cannot simply hire an electrician the way a house with a driveway can.",
+      "url": "https://bagl.com.au/insights/nsw-ev-charging-laws-strata-committee/"
+    },
+    {
+      "title": "Vale of Glamorgan to trial pavement channels for homes without driveways",
+      "date": "2026-11-23",
+      "source": "Vale of Glamorgan Council",
+      "category": "Curbside Charging",
+      "summary": "Vale of Glamorgan Council will trial flush pavement channels so residents without a driveway can run a charging cable from home to a car parked on the street without leaving it across the sidewalk. The resident pays for the channel, the trial does not reserve a parking space, and the council hopes to take applications from 1 January 2027.",
+      "url": "https://www.valeofglamorgan.gov.uk/en/our_council/press_and_communications/latest_news/2026/November/Council-to-begin-EV-charging-trial-for-residents-without-driveways.aspx"
+    },
+    {
+      "title": "Tesla drivers can now plug in and charge automatically at IONNA",
+      "date": "2026-11-18",
+      "source": "IONNA",
+      "category": "Charging Networks",
+      "summary": "IONNA now lets Tesla drivers start a fast-charging session by plugging in, at up to 400 kW, and Stellantis vehicles are scheduled to get the same automatic start next. The network says plug-and-charge now covers about two-thirds of EVs on the road, which matters for apartment and street-parked drivers who depend on public fast chargers.",
+      "url": "https://www.ionna.com/news/ionna-and-automaker-partners-prove-network-scale-with-multiple-cross-country-road-trips/"
+    },
+    {
+      "title": "Harvard report maps how to charge EVs at apartments and condos",
+      "date": "2026-11-16",
+      "source": "Harvard Salata Institute",
+      "category": "Urban EV Study",
+      "summary": "A Harvard Salata Institute report says the biggest barrier for tens of millions of Americans in apartments, condos, townhomes, and co-ops is finding a convenient place to plug in, not buying the car. It points to right-to-charge rules, faster permits, and charging near the building as the ways cities can close that gap for people who do not have a private garage or driveway.",
+      "url": "https://salatainstitute.harvard.edu/the-multifamily-charging-gap-making-evs-work-for-urban-resident/"
     }
   ]
 }
