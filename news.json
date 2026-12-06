@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-06",
   "articles": [
     {
-      "title": "Tesla opens a 12-stall Supercharger at a Bunnings in Heatherbrae",
-      "date": "2026-11-28",
-      "source": "The Driven",
-      "category": "Charging Networks",
-      "summary": "Tesla has switched on 12 Supercharger stalls, each up to 300 kW, at a Bunnings in Heatherbrae, New South Wales, and non-Tesla drivers can use them at $0.63 per kWh, against a Tesla price that starts at $0.45 per kWh. An older Supercharger down the road is still Tesla-only, so the open stalls and the posted non-Tesla price are what matter for drivers who do their fast charging in public.",
-      "url": "https://thedriven.io/2026/11/28/tesla-opens-new-supercharger-site-at-a-bunnings-store-on-key-holiday-route-ahead-of-christmas-rush/"
-    },
-    {
-      "title": "RAC says only 31 driveway-free EV charger grants were paid in a year",
-      "date": "2026-11-27",
-      "source": "RAC",
+      "title": "Felixstowe on-street chargers are aimed at homes without driveways",
+      "date": "2026-12-03",
+      "source": "East Anglian Daily Times",
       "category": "Curbside Charging",
-      "summary": "The RAC says a £500 UK grant for drivers without a driveway paid out just 31 times in the year since July 2026, even though it was meant to help buy a home charger together with a cross-pavement cable channel. A channel still needs council permission, some councils ban them or charge a yearly licence, and the grant ends in March 2027.",
-      "url": "https://media.rac.co.uk/rac-calls-on-government-to-end-electric-vehicle-driveway-divide"
+      "summary": "Suffolk County Council's contractor is marking Gainsborough Road in Felixstowe for on-street EV chargers meant for residents who do not have a private driveway. The council says the posts will not take away parking spaces and are part of a plan for 6,000 charge points, while a neighbor worries the street is already too tight to park on.",
+      "url": "https://www.eadt.co.uk/news/26779498.fears-new-felixstowe-ev-points-will-cause-parking-nightmare/"
     },
     {
-      "title": "NSW strata law will let apartment owners install an EV charger by notice",
-      "date": "2026-11-24",
-      "source": "Bugden Allen",
-      "category": "Right-to-Charge Laws",
-      "summary": "Once new New South Wales strata rules start, an apartment owner can install a prescribed EV charger by giving the strata committee notice, and the committee has three months to object or the request is treated as approved. The provisions are not in force yet, so owners still need the current special-resolution process, but the change is aimed at buildings where a resident cannot simply hire an electrician the way a house with a driveway can.",
-      "url": "https://bagl.com.au/insights/nsw-ev-charging-laws-strata-committee/"
-    },
-    {
-      "title": "Vale of Glamorgan to trial pavement channels for homes without driveways",
-      "date": "2026-11-23",
-      "source": "Vale of Glamorgan Council",
-      "category": "Curbside Charging",
-      "summary": "Vale of Glamorgan Council will trial flush pavement channels so residents without a driveway can run a charging cable from home to a car parked on the street without leaving it across the sidewalk. The resident pays for the channel, the trial does not reserve a parking space, and the council hopes to take applications from 1 January 2027.",
-      "url": "https://www.valeofglamorgan.gov.uk/en/our_council/press_and_communications/latest_news/2026/November/Council-to-begin-EV-charging-trial-for-residents-without-driveways.aspx"
-    },
-    {
-      "title": "Tesla drivers can now plug in and charge automatically at IONNA",
-      "date": "2026-11-18",
-      "source": "IONNA",
+      "title": "Tesla app now lets owners vote on the next Supercharger sites",
+      "date": "2026-12-03",
+      "source": "Not a Tesla App",
       "category": "Charging Networks",
-      "summary": "IONNA now lets Tesla drivers start a fast-charging session by plugging in, at up to 400 kW, and Stellantis vehicles are scheduled to get the same automatic start next. The network says plug-and-charge now covers about two-thirds of EVs on the road, which matters for apartment and street-parked drivers who depend on public fast chargers.",
-      "url": "https://www.ionna.com/news/ionna-and-automaker-partners-prove-network-scale-with-multiple-cross-country-road-trips/"
+      "summary": "Tesla owners can vote for proposed Supercharger locations inside the Tesla app, with up to five votes every three months and no separate login. Tesla's charging chief says the program already draws about 2,000 votes a day and that a voter-picked site is opening about every 11 days, which gives drivers who rely on public fast charging a way to ask for a stall closer to home.",
+      "url": "https://www.notateslaapp.com/news/5123/you-can-now-vote-for-superchargers-in-the-tesla-app"
     },
     {
-      "title": "Harvard report maps how to charge EVs at apartments and condos",
-      "date": "2026-11-16",
-      "source": "Harvard Salata Institute",
-      "category": "Urban EV Study",
-      "summary": "A Harvard Salata Institute report says the biggest barrier for tens of millions of Americans in apartments, condos, townhomes, and co-ops is finding a convenient place to plug in, not buying the car. It points to right-to-charge rules, faster permits, and charging near the building as the ways cities can close that gap for people who do not have a private garage or driveway.",
-      "url": "https://salatainstitute.harvard.edu/the-multifamily-charging-gap-making-evs-work-for-urban-resident/"
+      "title": "Rockville permits sidewalk channels for street-parked EV charging",
+      "date": "2026-12-01",
+      "source": "City of Rockville",
+      "category": "Curbside Charging",
+      "summary": "Rockville, Maryland now lets residents run a charging cord from home to a car at the curb through a sidewalk channel, and the city says this is the first U.S. installation of that kind in a public right of way. It also opened one online permit for home and commercial chargers and published rules for curbside pedestal chargers, so street-parked drivers have a legal path instead of leaving a cable across the sidewalk.",
+      "url": "https://www.rockvillemd.gov/news/2026/12/01/rockville-makes-it-easier-to-go-electric/"
+    },
+    {
+      "title": "Tesla Superchargers set a Thanksgiving record with fewer waits",
+      "date": "2026-12-01",
+      "source": "InsideEVs",
+      "category": "Charging Networks",
+      "summary": "Tesla says U.S. Superchargers had their busiest Thanksgiving week, peaking at 544,000 sessions and 18.7 gigawatt-hours on Saturday, while the share of sessions that had to wait for a stall fell to 0.44 percent. For drivers who cannot charge at home, that is a public fast-charging network absorbing a holiday rush instead of leaving them in line.",
+      "url": "https://insideevs.com/news/817295/tesla-supercharger-thanksgiving-record-wait-times/"
+    },
+    {
+      "title": "Electrify America is adding NACS plugs and larger stations",
+      "date": "2026-11-30",
+      "source": "Electrek",
+      "category": "Charging Networks",
+      "summary": "Electrify America said it will keep adding about 700 chargers a year, favor stations with at least 10 stalls, and open a 20-charger indoor station in Brooklyn in early 2027. It has started fitting existing chargers with Tesla-style NACS plugs, and its 2027 hardware is planned with both CCS and NACS cables, so drivers who live on public charging are less likely to arrive at the wrong plug.",
+      "url": "https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging/"
+    },
+    {
+      "title": "Reading switches on the first 200 lamppost chargers for homes without driveways",
+      "date": "2026-11-30",
+      "source": "Reading Borough Council",
+      "category": "Curbside Charging",
+      "summary": "Reading has installed the first 200 of a planned 2,600 on-street chargers, mounted on lampposts in terraced streets where almost half of households have no off-street parking. Every charger installed so far has been used, and the council says at least 90 percent of homes without a driveway will eventually be within 100 meters of one.",
+      "url": "https://media.reading.gov.uk/news/first-200-public-electric-vehicle-chargers-installed"
     }
   ]
 }

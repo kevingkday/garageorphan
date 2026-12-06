@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-06",
   "products": [
     {
       "id": "a2z-typhoon-pro-nacs-to-ccs-adapter",
@@ -418,6 +418,44 @@
       "image": "https://m.media-amazon.com/images/I/51ZbWV60MvL._AC_SL1254_.jpg",
       "imageAlt": "A2Z 16 ft NACS to NACS Level 2 extension cord",
       "dateAdded": "2026-11-29"
+    },
+    {
+      "id": "parkworld-nema-10-50-to-14-50-ev-adapter-cord",
+      "title": "Parkworld NEMA 10-50 to 14-50 EV Adapter Cord (10 ft)",
+      "badge": "🔌 3-Prong Range",
+      "badgeStyle": "brand",
+      "spec": "10-50 to 14-50",
+      "icon": "cord",
+      "summary": "Lets a portable EV charger with a 14-50 plug run from an older 3-prong NEMA 10-50 range outlet, the kind still found in some apartment and townhome kitchens. It is a 50-amp cord, so on a 50-amp circuit the car's charge limit has to stay at or below 40 amps, and the listing is for EV charging rather than an RV.",
+      "features": [
+        "10 ft 6-gauge outdoor cord from a NEMA 10-50 range plug to a lighted 14-50 receptacle",
+        "Rated 50 amps at 250 volts, so the breaker size still sets the safe charge limit"
+      ],
+      "asin": "B07K2J959L",
+      "amazonUrl": "https://www.amazon.com/dp/B07K2J959L",
+      "affiliateUrl": "https://www.amazon.com/dp/B07K2J959L?tag=garageorphan-20",
+      "image": "https://m.media-amazon.com/images/I/61fXPqPSejL._AC_SL1500_.jpg",
+      "imageAlt": "Parkworld 10 ft NEMA 10-50 to 14-50 EV adapter cord",
+      "dateAdded": "2026-12-06"
+    },
+    {
+      "id": "d-line-ev-ultra-sidewalk-cable-cover",
+      "title": "D-Line EV Ultra Floor Cord Cover (6.56 ft)",
+      "badge": "🚶 Sidewalk Cover",
+      "badgeStyle": "blue",
+      "spec": "8° / 6.56 ft",
+      "icon": "ramp",
+      "summary": "A low-profile cover for an EV charging cable that has to cross a sidewalk or shared walkway, with an 8-degree slope so people can walk over it. It is a flexible footpath cover that comes with a hazard sign, and it does not replace a city's permission to run a cord across a public sidewalk.",
+      "features": [
+        "6.56 ft flexible cover with a 0.7-inch channel sized for an EV charging cable",
+        "Ends can be zip-tied or padlocked so the cover stays with the cable"
+      ],
+      "asin": "B0DGGXG4VS",
+      "amazonUrl": "https://www.amazon.com/dp/B0DGGXG4VS",
+      "affiliateUrl": "https://www.amazon.com/dp/B0DGGXG4VS?tag=garageorphan-20",
+      "image": "https://m.media-amazon.com/images/I/71Ry39IyviL._AC_SL1500_.jpg",
+      "imageAlt": "D-Line low-profile black cover for an EV charging cable on a sidewalk",
+      "dateAdded": "2026-12-06"
     }
   ]
 }
