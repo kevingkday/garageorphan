@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-13",
   "products": [
     {
       "id": "a2z-typhoon-pro-nacs-to-ccs-adapter",
@@ -456,6 +456,63 @@
       "image": "https://m.media-amazon.com/images/I/71Ry39IyviL._AC_SL1500_.jpg",
       "imageAlt": "D-Line low-profile black cover for an EV charging cable on a sidewalk",
       "dateAdded": "2026-12-06"
+    },
+    {
+      "id": "neocharge-smart-splitter-14-30",
+      "title": "NeoCharge Smart Splitter for NEMA 14-30 Dryer Outlets",
+      "badge": "🔌 Dryer Sharing",
+      "badgeStyle": "brand",
+      "spec": "14-30 / 24A",
+      "icon": "adapter",
+      "summary": "Shares a 4-prong dryer outlet between the dryer and a Level 2 charger, and it switches back to the dryer automatically when a cycle starts. It is UL listed and capped at 24 amps, so the car has to stay at or below that, and a charger with a 14-50 plug needs a separate 14-30 adapter.",
+      "features": [
+        "Plugs into a NEMA 14-30 dryer outlet and auto-switches between the dryer and the EV",
+        "UL listed and limited to 24 amps, so it is not a dedicated 50-amp circuit"
+      ],
+      "asin": "B09RK66MTQ",
+      "amazonUrl": "https://www.amazon.com/dp/B09RK66MTQ",
+      "affiliateUrl": "https://www.amazon.com/dp/B09RK66MTQ?tag=garageorphan-20",
+      "image": "https://m.media-amazon.com/images/I/612MDXx2W7L._AC_SL1080_.jpg",
+      "imageAlt": "NeoCharge smart splitter plugged into a NEMA 14-30 dryer outlet",
+      "dateAdded": "2026-12-13"
+    },
+    {
+      "id": "parkworld-nema-6-50-to-14-50-ev-adapter-cord",
+      "title": "Parkworld NEMA 6-50 to 14-50 EV Adapter Cord (6 ft)",
+      "badge": "🔌 Welder Outlet",
+      "badgeStyle": "brand",
+      "spec": "6-50 to 14-50",
+      "icon": "cord",
+      "summary": "Lets a portable EV charger with a 14-50 plug run from a NEMA 6-50 welder outlet, the kind sometimes found in a townhome garage or a shared shop next to parking. It is a 6-foot, 6-gauge cord rated 50 amps, so on a 50-amp circuit the car's charge limit has to stay at or below 40 amps, and the listing is for EV charging rather than an RV.",
+      "features": [
+        "6 ft 6-gauge cord from a NEMA 6-50 welder plug to a lighted 14-50 receptacle",
+        "Rated 50 amps at 250 volts, so the breaker size still sets the safe charge limit"
+      ],
+      "asin": "B01N9PUCHQ",
+      "amazonUrl": "https://www.amazon.com/dp/B01N9PUCHQ",
+      "affiliateUrl": "https://www.amazon.com/dp/B01N9PUCHQ?tag=garageorphan-20",
+      "image": "https://m.media-amazon.com/images/I/41quynAvrrL._AC_.jpg",
+      "imageAlt": "Parkworld 6 ft NEMA 6-50 to 14-50 EV adapter cord",
+      "dateAdded": "2026-12-13"
+    },
+    {
+      "id": "lenz-nema-14-50-tesla-mobile-connector-adapter",
+      "title": "LENZ NEMA 14-50 Adapter for Tesla Mobile Connector",
+      "badge": "🔌 Tesla 14-50",
+      "badgeStyle": "purple",
+      "spec": "240V / 32A",
+      "icon": "adapter",
+      "summary": "Lets a Tesla Gen 2 or Gen 3 Mobile Connector plug into a NEMA 14-50 outlet, the 240-volt plug sometimes available in a shared garage, a townhome, or a host's driveway. It is rated 32 amps with a thermal sensor that can cut the charge back if the plug overheats, and it does not fit a Gen 1 Mobile Connector.",
+      "features": [
+        "16-inch ETL-listed adapter with a thermal sensor that can shut charging off if it overheats",
+        "For Tesla Gen 2 and Gen 3 Mobile Connectors only, at up to 32A"
+      ],
+      "asin": "B0CDL3GVLF",
+      "amazonUrl": "https://www.amazon.com/dp/B0CDL3GVLF",
+      "affiliateUrl": "https://www.amazon.com/dp/B0CDL3GVLF?tag=garageorphan-20",
+      "image": "https://m.media-amazon.com/images/I/51nw36LWRyL._AC_SL1500_.jpg",
+      "imageAlt": "LENZ NEMA 14-50 adapter for a Tesla Mobile Connector",
+      "dateAdded": "2026-12-13"
     }
   ]
 }
