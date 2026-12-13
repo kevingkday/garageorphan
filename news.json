@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-13",
   "articles": [
     {
-      "title": "Felixstowe on-street chargers are aimed at homes without driveways",
-      "date": "2026-12-03",
-      "source": "East Anglian Daily Times",
-      "category": "Curbside Charging",
-      "summary": "Suffolk County Council's contractor is marking Gainsborough Road in Felixstowe for on-street EV chargers meant for residents who do not have a private driveway. The council says the posts will not take away parking spaces and are part of a plan for 6,000 charge points, while a neighbor worries the street is already too tight to park on.",
-      "url": "https://www.eadt.co.uk/news/26779498.fears-new-felixstowe-ev-points-will-cause-parking-nightmare/"
-    },
-    {
-      "title": "Tesla app now lets owners vote on the next Supercharger sites",
-      "date": "2026-12-03",
-      "source": "Not a Tesla App",
-      "category": "Charging Networks",
-      "summary": "Tesla owners can vote for proposed Supercharger locations inside the Tesla app, with up to five votes every three months and no separate login. Tesla's charging chief says the program already draws about 2,000 votes a day and that a voter-picked site is opening about every 11 days, which gives drivers who rely on public fast charging a way to ask for a stall closer to home.",
-      "url": "https://www.notateslaapp.com/news/5123/you-can-now-vote-for-superchargers-in-the-tesla-app"
-    },
-    {
-      "title": "Rockville permits sidewalk channels for street-parked EV charging",
-      "date": "2026-12-01",
-      "source": "City of Rockville",
-      "category": "Curbside Charging",
-      "summary": "Rockville, Maryland now lets residents run a charging cord from home to a car at the curb through a sidewalk channel, and the city says this is the first U.S. installation of that kind in a public right of way. It also opened one online permit for home and commercial chargers and published rules for curbside pedestal chargers, so street-parked drivers have a legal path instead of leaving a cable across the sidewalk.",
-      "url": "https://www.rockvillemd.gov/news/2026/12/01/rockville-makes-it-easier-to-go-electric/"
-    },
-    {
-      "title": "Tesla Superchargers set a Thanksgiving record with fewer waits",
-      "date": "2026-12-01",
+      "title": "Uber puts Electrify America fast charging inside the driver app",
+      "date": "2026-12-10",
       "source": "InsideEVs",
       "category": "Charging Networks",
-      "summary": "Tesla says U.S. Superchargers had their busiest Thanksgiving week, peaking at 544,000 sessions and 18.7 gigawatt-hours on Saturday, while the share of sessions that had to wait for a stall fell to 0.44 percent. For drivers who cannot charge at home, that is a public fast-charging network absorbing a holiday rush instead of leaving them in line.",
-      "url": "https://insideevs.com/news/817295/tesla-supercharger-thanksgiving-record-wait-times/"
+      "summary": "Uber is adding Electrify America fast charging inside the driver app in Los Angeles, San Francisco, and San Diego, so a driver can find a stall, start the session, and pay without a separate charging account. Uber says the discount can reach about 40 percent, and its driver survey found that only about 46 percent of its American EV drivers have an overnight charger at home.",
+      "url": "https://insideevs.com/news/818424/uber-electric-ea-partnership-discount/"
     },
     {
-      "title": "Electrify America is adding NACS plugs and larger stations",
-      "date": "2026-11-30",
+      "title": "California orders utilities to connect EV chargers without a years-long grid wait",
+      "date": "2026-12-09",
+      "source": "Canary Media",
+      "category": "Grid Connections",
+      "summary": "California's utility commission ordered PG&E, Southern California Edison, and San Diego Gas & Electric to offer flexible grid connections, so a home or a charging site can add a large new load without waiting out a full utility upgrade. The hookup has to ease off when the local grid is strained, which is a practical path for an apartment building or a public charger that would otherwise sit in a queue measured in years.",
+      "url": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging"
+    },
+    {
+      "title": "Waltham discusses permits for charging cords across the sidewalk",
+      "date": "2026-12-08",
+      "source": "Waltham Times",
+      "category": "Curbside Charging",
+      "summary": "Waltham's city council committee discussed a permit that would let residents without driveways run a charging cord across the sidewalk, with a fee, the resident liable for the cord, and an ADA ramp over it. The committee wants the public works and wires departments involved before it writes an ordinance, so street charging is still a proposal, not a permit you can apply for yet.",
+      "url": "https://walthamtimes.org/2026/12/08/city-council-in-brief-cross-sidewalk-charging-for-waltham-residents-without-driveways/"
+    },
+    {
+      "title": "IONNA adds Plug & Charge and a charging discount for Stellantis EVs",
+      "date": "2026-12-08",
       "source": "Electrek",
       "category": "Charging Networks",
-      "summary": "Electrify America said it will keep adding about 700 chargers a year, favor stations with at least 10 stalls, and open a 20-charger indoor station in Brooklyn in early 2027. It has started fitting existing chargers with Tesla-style NACS plugs, and its 2027 hardware is planned with both CCS and NACS cables, so drivers who live on public charging are less likely to arrive at the wrong plug.",
-      "url": "https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging/"
+      "summary": "Starting this month, Jeep, Dodge, Ram, and Fiat electric vehicles get 10 percent off IONNA fast charging, or 25 percent off with an eligible Connect subscription, and Plug & Charge lets those cars start a session by plugging in. IONNA says that plug-and-go charging now covers about two-thirds of the EVs on the road, which matters for drivers who depend on public fast charging because they cannot plug in at home.",
+      "url": "https://electrek.co/2026/12/08/ionna-brings-discounted-charging-plug-charge-stellantis-evs/"
     },
     {
-      "title": "Reading switches on the first 200 lamppost chargers for homes without driveways",
-      "date": "2026-11-30",
-      "source": "Reading Borough Council",
+      "title": "Glen Eira plans 13 pole-mounted chargers on neighborhood streets",
+      "date": "2026-12-03",
+      "source": "Glen Eira City Council",
       "category": "Curbside Charging",
-      "summary": "Reading has installed the first 200 of a planned 2,600 on-street chargers, mounted on lampposts in terraced streets where almost half of households have no off-street parking. Every charger installed so far has been used, and the council says at least 90 percent of homes without a driveway will eventually be within 100 meters of one.",
-      "url": "https://media.reading.gov.uk/news/first-200-public-electric-vehicle-chargers-installed"
+      "summary": "Glen Eira City Council and two local utilities plan 13 pole-mounted public chargers across nine suburbs, with installation expected to start in December 2026. The chargers are for neighborhood streets where people already park, and the trial is set to run for three years.",
+      "url": "https://www.gleneira.vic.gov.au/about-council/news/latest-news/new-public-ev-charging-trial"
+    },
+    {
+      "title": "UK consultation would give renters a deadline on charger requests",
+      "date": "2026-12-01",
+      "source": "Transport + Energy",
+      "category": "Right-to-Charge Laws",
+      "summary": "A UK industry article explains a government consultation, open through December 16, that would give renters and leaseholders a clearer way to ask for a charger, including a proposed 28-day deadline for a written answer. A right to request is not a promise that the building will pay, and it still leaves out many flat dwellers who have no parking space of their own.",
+      "url": "https://transportandenergy.com/2026/12/01/inside-the-campaign-for-a-right-to-charge/"
     }
   ]
 }
