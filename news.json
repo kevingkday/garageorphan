@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-20",
   "articles": [
     {
-      "title": "Uber puts Electrify America fast charging inside the driver app",
-      "date": "2026-12-10",
+      "title": "Connecticut just turned its lampposts into EV chargers",
+      "date": "2026-12-18",
+      "source": "Electrek",
+      "category": "Curbside Charging",
+      "summary": "Voltpost has deployed its pole-mounted Voltpost Air Level 2 EV chargers on existing street lampposts across nine Connecticut communities, including New Haven, Bridgeport, and Stamford. Retrofitting lampposts avoids costly trenching and new utility poles, bringing practical curbside charging directly to street-parked drivers.",
+      "url": "https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/"
+    },
+    {
+      "title": "Ionna Now Operates 2,000 DC Fast-Charging Stalls",
+      "date": "2026-12-18",
+      "source": "EV Charging Stations",
+      "category": "Charging Networks",
+      "summary": "The automaker-backed IONNA fast-charging network has crossed 2,000 operational DC fast-charging stalls across its expanding U.S. footprint. More high-power multi-stall hubs give apartment and street-parked EV drivers another reliable fast-charging alternative when home charging isn't available.",
+      "url": "https://evchargingstations.com/chargingnews/ionna-2000-dc-fast-charging/"
+    },
+    {
+      "title": "Hyundai EV Drivers Get Seamless Access To Over 20,000 Tesla Superchargers In Europe",
+      "date": "2026-12-18",
       "source": "InsideEVs",
       "category": "Charging Networks",
-      "summary": "Uber is adding Electrify America fast charging inside the driver app in Los Angeles, San Francisco, and San Diego, so a driver can find a stall, start the session, and pay without a separate charging account. Uber says the discount can reach about 40 percent, and its driver survey found that only about 46 percent of its American EV drivers have an overnight charger at home.",
-      "url": "https://insideevs.com/news/818424/uber-electric-ea-partnership-discount/"
+      "summary": "Hyundai integrated more than 20,000 Tesla Superchargers directly into its Charge myHyundai platform, expanding seamless single-account access to over 287,000 DC fast chargers across 26 European countries. Unified app access reduces charging friction for urban EV drivers who rely on public fast-charging networks instead of a home charger.",
+      "url": "https://insideevs.com/news/819330/tesla-supercharger-europe-charge-myhyundai/"
     },
     {
-      "title": "California orders utilities to connect EV chargers without a years-long grid wait",
-      "date": "2026-12-09",
-      "source": "Canary Media",
-      "category": "Grid Connections",
-      "summary": "California's utility commission ordered PG&E, Southern California Edison, and San Diego Gas & Electric to offer flexible grid connections, so a home or a charging site can add a large new load without waiting out a full utility upgrade. The hookup has to ease off when the local grid is strained, which is a practical path for an apartment building or a public charger that would otherwise sit in a queue measured in years.",
-      "url": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging"
-    },
-    {
-      "title": "Waltham discusses permits for charging cords across the sidewalk",
-      "date": "2026-12-08",
-      "source": "Waltham Times",
-      "category": "Curbside Charging",
-      "summary": "Waltham's city council committee discussed a permit that would let residents without driveways run a charging cord across the sidewalk, with a fee, the resident liable for the cord, and an ADA ramp over it. The committee wants the public works and wires departments involved before it writes an ordinance, so street charging is still a proposal, not a permit you can apply for yet.",
-      "url": "https://walthamtimes.org/2026/12/08/city-council-in-brief-cross-sidewalk-charging-for-waltham-residents-without-driveways/"
-    },
-    {
-      "title": "IONNA adds Plug & Charge and a charging discount for Stellantis EVs",
-      "date": "2026-12-08",
+      "title": "Wawa now offers EV charging at 1 in 4 stores",
+      "date": "2026-12-17",
       "source": "Electrek",
       "category": "Charging Networks",
-      "summary": "Starting this month, Jeep, Dodge, Ram, and Fiat electric vehicles get 10 percent off IONNA fast charging, or 25 percent off with an eligible Connect subscription, and Plug & Charge lets those cars start a session by plugging in. IONNA says that plug-and-go charging now covers about two-thirds of the EVs on the road, which matters for drivers who depend on public fast charging because they cannot plug in at home.",
-      "url": "https://electrek.co/2026/12/08/ionna-brings-discounted-charging-plug-charge-stellantis-evs/"
+      "summary": "Wawa has expanded EV charging to more than 300 convenience stores—one in four locations—totaling over 2,900 DC fast-charging stalls and 32 million charging sessions to date. Fast chargers at everyday neighborhood stops make quick top-ups easier for renters and condo residents who don't have overnight driveway charging.",
+      "url": "https://electrek.co/2026/12/17/wawa-now-offers-ev-charging-at-1-in-4-stores/"
     },
     {
-      "title": "Glen Eira plans 13 pole-mounted chargers on neighborhood streets",
-      "date": "2026-12-03",
-      "source": "Glen Eira City Council",
+      "title": "Regulator approves 'EV charger tax' in bid to fast-track rollout",
+      "date": "2026-12-17",
+      "source": "ABC News",
       "category": "Curbside Charging",
-      "summary": "Glen Eira City Council and two local utilities plan 13 pole-mounted public chargers across nine suburbs, with installation expected to start in December 2026. The chargers are for neighborhood streets where people already park, and the trial is set to run for three years.",
-      "url": "https://www.gleneira.vic.gov.au/about-council/news/latest-news/new-public-ev-charging-trial"
+      "summary": "Australia's energy market regulator (AEMC) approved a rule allowing electricity distribution networks to help fund and deploy up to 14,000 public and kerbside EV chargers by 2029, adding roughly $1 a year to typical household power bills over five years. The utility-backed rollout targets high-density neighborhoods and regional gaps where street-parked drivers lack off-street parking.",
+      "url": "https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134"
     },
     {
-      "title": "UK consultation would give renters a deadline on charger requests",
-      "date": "2026-12-01",
-      "source": "Transport + Energy",
-      "category": "Right-to-Charge Laws",
-      "summary": "A UK industry article explains a government consultation, open through December 16, that would give renters and leaseholders a clearer way to ask for a charger, including a proposed 28-day deadline for a written answer. A right to request is not a promise that the building will pay, and it still leaves out many flat dwellers who have no parking space of their own.",
-      "url": "https://transportandenergy.com/2026/12/01/inside-the-campaign-for-a-right-to-charge/"
+      "title": "Renault and Tohmo bring vehicle-to-grid to French flats",
+      "date": "2026-12-14",
+      "source": "Automotive World",
+      "category": "Apartment Charging",
+      "summary": "Renault Group and Tohmo launched Europe's first consumer vehicle-to-grid (V2G) bidirectional charging offer for apartment buildings in France. Allowing multi-unit residents to feed stored battery energy back to the grid while parked helps lower charging costs for city drivers who live in flats.",
+      "url": "https://www.automotiveworld.com/news/renault-and-tohmo-bring-vehicle-to-grid-to-french-flats/"
     }
   ]
 }

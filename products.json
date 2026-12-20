@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-20",
   "products": [
     {
       "id": "a2z-typhoon-pro-nacs-to-ccs-adapter",
@@ -513,6 +513,63 @@
       "image": "https://m.media-amazon.com/images/I/51nw36LWRyL._AC_SL1500_.jpg",
       "imageAlt": "LENZ NEMA 14-50 adapter for a Tesla Mobile Connector",
       "dateAdded": "2026-12-13"
+    },
+    {
+      "id": "sockitbox-large-weatherproof-cord-box",
+      "title": "SockitBox Large Weatherproof Outdoor Connection Box (IP55)",
+      "badge": "🌧️ Weather Shield",
+      "badgeStyle": "blue",
+      "spec": "IP55 Weatherproof",
+      "icon": "shield",
+      "summary": "Seals outdoor extension cord connections and portable EV charger bricks inside a heavy-duty IP55 weatherproof enclosure. Essential for street-parked or apartment drivers running a Level 1 cord outdoors in rain, sleet, or snow.",
+      "features": [
+        "IP55 silicone-gasket weatherproof seal",
+        "Large interior fits heavy-duty plugs and cord junctions"
+      ],
+      "asin": "B018A1GYEG",
+      "amazonUrl": "https://www.amazon.com/dp/B018A1GYEG",
+      "affiliateUrl": "https://www.amazon.com/dp/B018A1GYEG?tag=garageorphan-20",
+      "image": "https://m.media-amazon.com/images/I/71ZZ5a9W5jL._SL1254_.jpg",
+      "imageAlt": "SockitBox Large IP55 weatherproof outdoor electrical connection box in green",
+      "dateAdded": "2026-12-20"
+    },
+    {
+      "id": "fanttik-x8-apex-portable-tire-inflator",
+      "title": "Fanttik X8 APEX Cordless Portable Tire Inflator",
+      "badge": "🛞 Range Saver",
+      "badgeStyle": "emerald",
+      "spec": "150 PSI Cordless",
+      "icon": "battery",
+      "summary": "Heavy EVs rarely carry a spare tire, and cold outdoor street parking drops tire pressure fast—cutting your driving range. Keep this rechargeable 150 PSI cordless inflator in your trunk to top up tires anywhere without needing a garage compressor.",
+      "features": [
+        "Cordless 150 PSI fast inflation with auto shut-off",
+        "Built-in LED flashlight and USB power bank for curbside emergencies"
+      ],
+      "asin": "B09YD2D96V",
+      "amazonUrl": "https://www.amazon.com/dp/B09YD2D96V",
+      "affiliateUrl": "https://www.amazon.com/dp/B09YD2D96V?tag=garageorphan-20",
+      "image": "https://m.media-amazon.com/images/I/61iKKq+XPXL._AC_SL1500_.jpg",
+      "imageAlt": "Fanttik X8 APEX cordless portable tire inflator air compressor",
+      "dateAdded": "2026-12-20"
+    },
+    {
+      "id": "parkworld-nema-tt-30-to-14-50-ev-adapter-cord",
+      "title": "Parkworld NEMA TT-30 to 14-50 EV Adapter Cord (4 ft)",
+      "badge": "🏕️ RV Outlet Access",
+      "badgeStyle": "amber",
+      "spec": "TT-30P to 14-50R",
+      "icon": "adapter",
+      "summary": "Adapts a standard 120V 30-amp RV park or campground NEMA TT-30 outlet to a NEMA 14-50 receptacle wired specifically for EV portable chargers. Gives garage-less EV drivers an extra charging option at RV pedestals, campsites, and temporary outdoor parking spots.",
+      "features": [
+        "Wired specifically for EV chargers (not for RVs)",
+        "4-foot 10 AWG heavy-duty copper cord with molded plugs"
+      ],
+      "asin": "B07BRLRLHX",
+      "amazonUrl": "https://www.amazon.com/dp/B07BRLRLHX",
+      "affiliateUrl": "https://www.amazon.com/dp/B07BRLRLHX?tag=garageorphan-20",
+      "image": "https://m.media-amazon.com/images/I/41nAJdS7vBL._AC_.jpg",
+      "imageAlt": "Parkworld 4-foot NEMA TT-30P to 14-50R EV charging adapter cord",
+      "dateAdded": "2026-12-20"
     }
   ]
 }
