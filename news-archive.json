@@ -1,0 +1,545 @@
+{
+  "lastUpdated": "2026-12-20",
+  "articles": [
+    {
+      "slug": "connecticut-just-turned-its-lampposts-into-ev-chargers",
+      "title": "Connecticut just turned its lampposts into EV chargers",
+      "date": "2026-12-18",
+      "source": "Electrek",
+      "category": "Curbside Charging",
+      "summary": "Voltpost has deployed its pole-mounted Voltpost Air Level 2 EV chargers on existing street lampposts across nine Connecticut communities, including New Haven, Bridgeport, and Stamford. Retrofitting lampposts avoids costly trenching and new utility poles, bringing practical curbside charging directly to street-parked drivers.",
+      "url": "https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/",
+      "weekOf": "2026-12-20"
+    },
+    {
+      "slug": "hyundai-ev-drivers-get-seamless-access-to-over-20-000-tesla-superchargers-in-eur",
+      "title": "Hyundai EV Drivers Get Seamless Access To Over 20,000 Tesla Superchargers In Europe",
+      "date": "2026-12-18",
+      "source": "InsideEVs",
+      "category": "Charging Networks",
+      "summary": "Hyundai integrated more than 20,000 Tesla Superchargers directly into its Charge myHyundai platform, expanding seamless single-account access to over 287,000 DC fast chargers across 26 European countries. Unified app access reduces charging friction for urban EV drivers who rely on public fast-charging networks instead of a home charger.",
+      "url": "https://insideevs.com/news/819330/tesla-supercharger-europe-charge-myhyundai/",
+      "weekOf": "2026-12-20"
+    },
+    {
+      "slug": "ionna-now-operates-2-000-dc-fast-charging-stalls",
+      "title": "Ionna Now Operates 2,000 DC Fast-Charging Stalls",
+      "date": "2026-12-18",
+      "source": "EV Charging Stations",
+      "category": "Charging Networks",
+      "summary": "The automaker-backed IONNA fast-charging network has crossed 2,000 operational DC fast-charging stalls across its expanding U.S. footprint. More high-power multi-stall hubs give apartment and street-parked EV drivers another reliable fast-charging alternative when home charging isn't available.",
+      "url": "https://evchargingstations.com/chargingnews/ionna-2000-dc-fast-charging/",
+      "weekOf": "2026-12-20"
+    },
+    {
+      "slug": "regulator-approves-ev-charger-tax-in-bid-to-fast-track-rollout",
+      "title": "Regulator approves 'EV charger tax' in bid to fast-track rollout",
+      "date": "2026-12-17",
+      "source": "ABC News",
+      "category": "Curbside Charging",
+      "summary": "Australia's energy market regulator (AEMC) approved a rule allowing electricity distribution networks to help fund and deploy up to 14,000 public and kerbside EV chargers by 2029, adding roughly $1 a year to typical household power bills over five years. The utility-backed rollout targets high-density neighborhoods and regional gaps where street-parked drivers lack off-street parking.",
+      "url": "https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134",
+      "weekOf": "2026-12-20"
+    },
+    {
+      "slug": "wawa-now-offers-ev-charging-at-1-in-4-stores",
+      "title": "Wawa now offers EV charging at 1 in 4 stores",
+      "date": "2026-12-17",
+      "source": "Electrek",
+      "category": "Charging Networks",
+      "summary": "Wawa has expanded EV charging to more than 300 convenience stores—one in four locations—totaling over 2,900 DC fast-charging stalls and 32 million charging sessions to date. Fast chargers at everyday neighborhood stops make quick top-ups easier for renters and condo residents who don't have overnight driveway charging.",
+      "url": "https://electrek.co/2026/12/17/wawa-now-offers-ev-charging-at-1-in-4-stores/",
+      "weekOf": "2026-12-20"
+    },
+    {
+      "slug": "renault-and-tohmo-bring-vehicle-to-grid-to-french-flats",
+      "title": "Renault and Tohmo bring vehicle-to-grid to French flats",
+      "date": "2026-12-14",
+      "source": "Automotive World",
+      "category": "Apartment Charging",
+      "summary": "Renault Group and Tohmo launched Europe's first consumer vehicle-to-grid (V2G) bidirectional charging offer for apartment buildings in France. Allowing multi-unit residents to feed stored battery energy back to the grid while parked helps lower charging costs for city drivers who live in flats.",
+      "url": "https://www.automotiveworld.com/news/renault-and-tohmo-bring-vehicle-to-grid-to-french-flats/",
+      "weekOf": "2026-12-20"
+    },
+    {
+      "slug": "uber-puts-electrify-america-fast-charging-inside-the-driver-app",
+      "title": "Uber puts Electrify America fast charging inside the driver app",
+      "date": "2026-12-10",
+      "source": "InsideEVs",
+      "category": "Charging Networks",
+      "summary": "Uber is adding Electrify America fast charging inside the driver app in Los Angeles, San Francisco, and San Diego, so a driver can find a stall, start the session, and pay without a separate charging account. Uber says the discount can reach about 40 percent, and its driver survey found that only about 46 percent of its American EV drivers have an overnight charger at home.",
+      "url": "https://insideevs.com/news/818424/uber-electric-ea-partnership-discount/",
+      "weekOf": "2026-12-13"
+    },
+    {
+      "slug": "california-orders-utilities-to-connect-ev-chargers-without-a-years-long-grid-wai",
+      "title": "California orders utilities to connect EV chargers without a years-long grid wait",
+      "date": "2026-12-09",
+      "source": "Canary Media",
+      "category": "Grid Connections",
+      "summary": "California's utility commission ordered PG&E, Southern California Edison, and San Diego Gas & Electric to offer flexible grid connections, so a home or a charging site can add a large new load without waiting out a full utility upgrade. The hookup has to ease off when the local grid is strained, which is a practical path for an apartment building or a public charger that would otherwise sit in a queue measured in years.",
+      "url": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging",
+      "weekOf": "2026-12-13"
+    },
+    {
+      "slug": "ionna-adds-plug-and-charge-and-a-charging-discount-for-stellantis-evs",
+      "title": "IONNA adds Plug & Charge and a charging discount for Stellantis EVs",
+      "date": "2026-12-08",
+      "source": "Electrek",
+      "category": "Charging Networks",
+      "summary": "Starting this month, Jeep, Dodge, Ram, and Fiat electric vehicles get 10 percent off IONNA fast charging, or 25 percent off with an eligible Connect subscription, and Plug & Charge lets those cars start a session by plugging in. IONNA says that plug-and-go charging now covers about two-thirds of the EVs on the road, which matters for drivers who depend on public fast charging because they cannot plug in at home.",
+      "url": "https://electrek.co/2026/12/08/ionna-brings-discounted-charging-plug-charge-stellantis-evs/",
+      "weekOf": "2026-12-13"
+    },
+    {
+      "slug": "waltham-discusses-permits-for-charging-cords-across-the-sidewalk",
+      "title": "Waltham discusses permits for charging cords across the sidewalk",
+      "date": "2026-12-08",
+      "source": "Waltham Times",
+      "category": "Curbside Charging",
+      "summary": "Waltham's city council committee discussed a permit that would let residents without driveways run a charging cord across the sidewalk, with a fee, the resident liable for the cord, and an ADA ramp over it. The committee wants the public works and wires departments involved before it writes an ordinance, so street charging is still a proposal, not a permit you can apply for yet.",
+      "url": "https://walthamtimes.org/2026/12/08/city-council-in-brief-cross-sidewalk-charging-for-waltham-residents-without-driveways/",
+      "weekOf": "2026-12-13"
+    },
+    {
+      "slug": "glen-eira-plans-13-pole-mounted-chargers-on-neighborhood-streets",
+      "title": "Glen Eira plans 13 pole-mounted chargers on neighborhood streets",
+      "date": "2026-12-03",
+      "source": "Glen Eira City Council",
+      "category": "Curbside Charging",
+      "summary": "Glen Eira City Council and two local utilities plan 13 pole-mounted public chargers across nine suburbs, with installation expected to start in December 2026. The chargers are for neighborhood streets where people already park, and the trial is set to run for three years.",
+      "url": "https://www.gleneira.vic.gov.au/about-council/news/latest-news/new-public-ev-charging-trial",
+      "weekOf": "2026-12-13"
+    },
+    {
+      "slug": "uk-consultation-would-give-renters-a-deadline-on-charger-requests",
+      "title": "UK consultation would give renters a deadline on charger requests",
+      "date": "2026-12-01",
+      "source": "Transport + Energy",
+      "category": "Right-to-Charge Laws",
+      "summary": "A UK industry article explains a government consultation, open through December 16, that would give renters and leaseholders a clearer way to ask for a charger, including a proposed 28-day deadline for a written answer. A right to request is not a promise that the building will pay, and it still leaves out many flat dwellers who have no parking space of their own.",
+      "url": "https://transportandenergy.com/2026/12/01/inside-the-campaign-for-a-right-to-charge/",
+      "weekOf": "2026-12-13"
+    },
+    {
+      "slug": "felixstowe-on-street-chargers-are-aimed-at-homes-without-driveways",
+      "title": "Felixstowe on-street chargers are aimed at homes without driveways",
+      "date": "2026-12-03",
+      "source": "East Anglian Daily Times",
+      "category": "Curbside Charging",
+      "summary": "Suffolk County Council's contractor is marking Gainsborough Road in Felixstowe for on-street EV chargers meant for residents who do not have a private driveway. The council says the posts will not take away parking spaces and are part of a plan for 6,000 charge points, while a neighbor worries the street is already too tight to park on.",
+      "url": "https://www.eadt.co.uk/news/26779498.fears-new-felixstowe-ev-points-will-cause-parking-nightmare/",
+      "weekOf": "2026-12-06"
+    },
+    {
+      "slug": "tesla-app-now-lets-owners-vote-on-the-next-supercharger-sites",
+      "title": "Tesla app now lets owners vote on the next Supercharger sites",
+      "date": "2026-12-03",
+      "source": "Not a Tesla App",
+      "category": "Charging Networks",
+      "summary": "Tesla owners can vote for proposed Supercharger locations inside the Tesla app, with up to five votes every three months and no separate login. Tesla's charging chief says the program already draws about 2,000 votes a day and that a voter-picked site is opening about every 11 days, which gives drivers who rely on public fast charging a way to ask for a stall closer to home.",
+      "url": "https://www.notateslaapp.com/news/5123/you-can-now-vote-for-superchargers-in-the-tesla-app",
+      "weekOf": "2026-12-06"
+    },
+    {
+      "slug": "rockville-permits-sidewalk-channels-for-street-parked-ev-charging",
+      "title": "Rockville permits sidewalk channels for street-parked EV charging",
+      "date": "2026-12-01",
+      "source": "City of Rockville",
+      "category": "Curbside Charging",
+      "summary": "Rockville, Maryland now lets residents run a charging cord from home to a car at the curb through a sidewalk channel, and the city says this is the first U.S. installation of that kind in a public right of way. It also opened one online permit for home and commercial chargers and published rules for curbside pedestal chargers, so street-parked drivers have a legal path instead of leaving a cable across the sidewalk.",
+      "url": "https://www.rockvillemd.gov/news/2026/12/01/rockville-makes-it-easier-to-go-electric/",
+      "weekOf": "2026-12-06"
+    },
+    {
+      "slug": "tesla-superchargers-set-a-thanksgiving-record-with-fewer-waits",
+      "title": "Tesla Superchargers set a Thanksgiving record with fewer waits",
+      "date": "2026-12-01",
+      "source": "InsideEVs",
+      "category": "Charging Networks",
+      "summary": "Tesla says U.S. Superchargers had their busiest Thanksgiving week, peaking at 544,000 sessions and 18.7 gigawatt-hours on Saturday, while the share of sessions that had to wait for a stall fell to 0.44 percent. For drivers who cannot charge at home, that is a public fast-charging network absorbing a holiday rush instead of leaving them in line.",
+      "url": "https://insideevs.com/news/817295/tesla-supercharger-thanksgiving-record-wait-times/",
+      "weekOf": "2026-12-06"
+    },
+    {
+      "slug": "electrify-america-is-adding-nacs-plugs-and-larger-stations",
+      "title": "Electrify America is adding NACS plugs and larger stations",
+      "date": "2026-11-30",
+      "source": "Electrek",
+      "category": "Charging Networks",
+      "summary": "Electrify America said it will keep adding about 700 chargers a year, favor stations with at least 10 stalls, and open a 20-charger indoor station in Brooklyn in early 2027. It has started fitting existing chargers with Tesla-style NACS plugs, and its 2027 hardware is planned with both CCS and NACS cables, so drivers who live on public charging are less likely to arrive at the wrong plug.",
+      "url": "https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging/",
+      "weekOf": "2026-12-06"
+    },
+    {
+      "slug": "reading-switches-on-the-first-200-lamppost-chargers-for-homes-without-driveways",
+      "title": "Reading switches on the first 200 lamppost chargers for homes without driveways",
+      "date": "2026-11-30",
+      "source": "Reading Borough Council",
+      "category": "Curbside Charging",
+      "summary": "Reading has installed the first 200 of a planned 2,600 on-street chargers, mounted on lampposts in terraced streets where almost half of households have no off-street parking. Every charger installed so far has been used, and the council says at least 90 percent of homes without a driveway will eventually be within 100 meters of one.",
+      "url": "https://media.reading.gov.uk/news/first-200-public-electric-vehicle-chargers-installed",
+      "weekOf": "2026-12-06"
+    },
+    {
+      "slug": "tesla-opens-a-12-stall-supercharger-at-a-bunnings-in-heatherbrae",
+      "title": "Tesla opens a 12-stall Supercharger at a Bunnings in Heatherbrae",
+      "date": "2026-11-28",
+      "source": "The Driven",
+      "category": "Charging Networks",
+      "summary": "Tesla has switched on 12 Supercharger stalls, each up to 300 kW, at a Bunnings in Heatherbrae, New South Wales, and non-Tesla drivers can use them at $0.63 per kWh, against a Tesla price that starts at $0.45 per kWh. An older Supercharger down the road is still Tesla-only, so the open stalls and the posted non-Tesla price are what matter for drivers who do their fast charging in public.",
+      "url": "https://thedriven.io/2026/11/28/tesla-opens-new-supercharger-site-at-a-bunnings-store-on-key-holiday-route-ahead-of-christmas-rush/",
+      "weekOf": "2026-11-29"
+    },
+    {
+      "slug": "rac-says-only-31-driveway-free-ev-charger-grants-were-paid-in-a-year",
+      "title": "RAC says only 31 driveway-free EV charger grants were paid in a year",
+      "date": "2026-11-27",
+      "source": "RAC",
+      "category": "Curbside Charging",
+      "summary": "The RAC says a £500 UK grant for drivers without a driveway paid out just 31 times in the year since July 2026, even though it was meant to help buy a home charger together with a cross-pavement cable channel. A channel still needs council permission, some councils ban them or charge a yearly licence, and the grant ends in March 2027.",
+      "url": "https://media.rac.co.uk/rac-calls-on-government-to-end-electric-vehicle-driveway-divide",
+      "weekOf": "2026-11-29"
+    },
+    {
+      "slug": "nsw-strata-law-will-let-apartment-owners-install-an-ev-charger-by-notice",
+      "title": "NSW strata law will let apartment owners install an EV charger by notice",
+      "date": "2026-11-24",
+      "source": "Bugden Allen",
+      "category": "Right-to-Charge Laws",
+      "summary": "Once new New South Wales strata rules start, an apartment owner can install a prescribed EV charger by giving the strata committee notice, and the committee has three months to object or the request is treated as approved. The provisions are not in force yet, so owners still need the current special-resolution process, but the change is aimed at buildings where a resident cannot simply hire an electrician the way a house with a driveway can.",
+      "url": "https://bagl.com.au/insights/nsw-ev-charging-laws-strata-committee/",
+      "weekOf": "2026-11-29"
+    },
+    {
+      "slug": "vale-of-glamorgan-to-trial-pavement-channels-for-homes-without-driveways",
+      "title": "Vale of Glamorgan to trial pavement channels for homes without driveways",
+      "date": "2026-11-23",
+      "source": "Vale of Glamorgan Council",
+      "category": "Curbside Charging",
+      "summary": "Vale of Glamorgan Council will trial flush pavement channels so residents without a driveway can run a charging cable from home to a car parked on the street without leaving it across the sidewalk. The resident pays for the channel, the trial does not reserve a parking space, and the council hopes to take applications from 1 January 2027.",
+      "url": "https://www.valeofglamorgan.gov.uk/en/our_council/press_and_communications/latest_news/2026/November/Council-to-begin-EV-charging-trial-for-residents-without-driveways.aspx",
+      "weekOf": "2026-11-29"
+    },
+    {
+      "slug": "tesla-drivers-can-now-plug-in-and-charge-automatically-at-ionna",
+      "title": "Tesla drivers can now plug in and charge automatically at IONNA",
+      "date": "2026-11-18",
+      "source": "IONNA",
+      "category": "Charging Networks",
+      "summary": "IONNA now lets Tesla drivers start a fast-charging session by plugging in, at up to 400 kW, and Stellantis vehicles are scheduled to get the same automatic start next. The network says plug-and-charge now covers about two-thirds of EVs on the road, which matters for apartment and street-parked drivers who depend on public fast chargers.",
+      "url": "https://www.ionna.com/news/ionna-and-automaker-partners-prove-network-scale-with-multiple-cross-country-road-trips/",
+      "weekOf": "2026-11-29"
+    },
+    {
+      "slug": "harvard-report-maps-how-to-charge-evs-at-apartments-and-condos",
+      "title": "Harvard report maps how to charge EVs at apartments and condos",
+      "date": "2026-11-16",
+      "source": "Harvard Salata Institute",
+      "category": "Urban EV Study",
+      "summary": "A Harvard Salata Institute report says the biggest barrier for tens of millions of Americans in apartments, condos, townhomes, and co-ops is finding a convenient place to plug in, not buying the car. It points to right-to-charge rules, faster permits, and charging near the building as the ways cities can close that gap for people who do not have a private garage or driveway.",
+      "url": "https://salatainstitute.harvard.edu/the-multifamily-charging-gap-making-evs-work-for-urban-resident/",
+      "weekOf": "2026-11-29"
+    },
+    {
+      "slug": "essential-energy-gets-green-light-to-trial-300-streetlights-with-built-in-ev-cha",
+      "title": "Essential Energy gets green light to trial 300 streetlights with built-in EV chargers",
+      "date": "2026-11-20",
+      "source": "The Driven",
+      "category": "Curbside Charging",
+      "summary": "Essential Energy, the regional New South Wales power network, has approval to trial 300 streetlights with the charger built into the pole, aimed at towns where many drivers have nowhere off the street to plug in. The trial is paid for by the network and the Australian Renewable Energy Agency rather than household power bills, but it does not start until 2028, and the chargers have to be sold to a private operator or removed when the waiver ends.",
+      "url": "https://thedriven.io/2026/11/20/network-gets-green-light-to-roll-out-300-streetlights-that-double-as-kerbside-ev-chargers/",
+      "weekOf": "2026-11-22"
+    },
+    {
+      "slug": "brisbane-apartment-owners-can-now-install-ev-chargers-after-origin-retrofit",
+      "title": "Brisbane apartment owners can now install EV chargers after Origin retrofit",
+      "date": "2026-11-19",
+      "source": "The Driven",
+      "category": "Apartment Charging",
+      "summary": "Owners at the Urban Edge apartments in Kelvin Grove, Brisbane, can now add a charger in their own parking bay after Origin installed shared cabling and load management, with ARENA covering half of the $700,000 retrofit. The body corporate already approved the work, and each owner pays about $5,000 for their bay, which is the kind of building-wide upgrade apartment and condo residents usually cannot do on their own.",
+      "url": "https://thedriven.io/2026/11/19/brisbane-apartment-owners-can-now-install-ev-chargers-after-origin-retrofit/",
+      "weekOf": "2026-11-22"
+    },
+    {
+      "slug": "home-charger-sharing-can-help-bridge-the-uk-s-ev-divide",
+      "title": "Home charger sharing can help bridge the UK's EV divide",
+      "date": "2026-11-19",
+      "source": "Zemo Partnership",
+      "category": "Driveway Sharing",
+      "summary": "Zemo Partnership is urging people with a home charger to share it with neighbours who have no driveway, so those drivers can plug in nearby, often for less than a public charger, while the host earns from a plug that otherwise sits idle. Hosts set the price and accept each booking, and groups including the AA and EVA England say the unused private chargers could help the millions of UK households that cannot install their own.",
+      "url": "https://www.zemo.org.uk/news-events/news,home-charger-sharing-can-help-bridge-the-uks-ev-divide_4877.htm",
+      "weekOf": "2026-11-22"
+    },
+    {
+      "slug": "in-kerb-ev-charge-points-to-be-trialled-in-east-lothian",
+      "title": "In-kerb EV charge points to be trialled in East Lothian",
+      "date": "2026-11-19",
+      "source": "EV Infrastructure News",
+      "category": "Curbside Charging",
+      "summary": "Three chargers built flush into the kerb are now live in East Lothian, Scotland, including one on a residential street, in a trial aimed at the nearly one in three UK households with no driveway. Drivers start a session with the same apps as the council's other chargers, and the partners are measuring whether a flat kerb unit can serve street-parked cars without cluttering the sidewalk.",
+      "url": "https://www.evinfrastructurenews.com/public-charging/in-kerb-ev-charge-points-to-be-trialled-in-east-lothian",
+      "weekOf": "2026-11-22"
+    },
+    {
+      "slug": "chevy-gmc-and-cadillac-ev-owners-can-now-plug-and-charge-at-electrify-america",
+      "title": "Chevy, GMC, and Cadillac EV owners can now plug and charge at Electrify America",
+      "date": "2026-11-17",
+      "source": "InsideEVs",
+      "category": "Charging Networks",
+      "summary": "Chevy, GMC, and Cadillac drivers enrolled in GM Energy Pass can now start a session at Electrify America by plugging in, with power flowing in about 45 seconds and no separate app at the stall. It is live on GM cars with a CCS port, and GM says NACS-port cars get the same Electrify America feature in early 2027, which matters for apartment and street-parked drivers who do most of their charging in public.",
+      "url": "https://insideevs.com/news/815783/plug-charge-electrify-america-gm/",
+      "weekOf": "2026-11-22"
+    },
+    {
+      "slug": "ku-ring-gai-council-installs-21-kerbside-ev-charging-ports",
+      "title": "Ku-ring-gai Council installs 21 kerbside EV charging ports",
+      "date": "2026-11-12",
+      "source": "The Driven",
+      "category": "Curbside Charging",
+      "summary": "Ku-ring-gai Council has switched on 21 new kerbside charging ports across Sydney's north, paid for by a NSW government grant and aimed at residents who have no garage or driveway. Drivers need to bring their own Type 2 cable, and the mayor said the point is to put chargers on the street where people already park so an EV is practical without off-street parking.",
+      "url": "https://thedriven.io/2026/11/12/ku-ring-gai-council-installs-21-kerbside-ev-charging-ports/",
+      "weekOf": "2026-11-22"
+    },
+    {
+      "slug": "tesla-evs-get-a-plug-and-charge-option-at-ionna-through-the-presto-app",
+      "title": "Tesla EVs get a plug-and-charge option at IONNA through the Presto app",
+      "date": "2026-11-14",
+      "source": "EVChargingStations.com",
+      "category": "Charging Networks",
+      "summary": "IONNA and Presto Charging now let a compatible Tesla start a session at IONNA fast chargers by plugging in, after a one-time setup in the Presto app. That is useful for drivers who cannot charge at home, though some cars from before 2022 may not work, and the first Autocharge session is the one Presto says will be free.",
+      "url": "https://evchargingstations.com/chargingnews/tesla-autocharge-ionna/",
+      "weekOf": "2026-11-15"
+    },
+    {
+      "slug": "lamppost-ev-chargers-proposed-for-26-leigh-and-milton-streets",
+      "title": "Lamppost EV chargers proposed for 26 Leigh and Milton streets",
+      "date": "2026-11-12",
+      "source": "Southend Today",
+      "category": "Curbside Charging",
+      "summary": "Southend is asking residents until November 18 about 26 lamppost chargers in Leigh and Milton, most of them next to a bay that only an electric car could use while it is charging. The rollout is aimed at drivers with no off-street parking, and a gas car would lose that space for an 18-month trial.",
+      "url": "https://southendtoday.co.uk/leigh-milton-ev-charger-consultation/",
+      "weekOf": "2026-11-15"
+    },
+    {
+      "slug": "latest-canadian-budget-packs-funding-for-55-000-new-ev-chargers",
+      "title": "Latest Canadian budget packs funding for 55,000 new EV chargers",
+      "date": "2026-11-12",
+      "source": "Electrek",
+      "category": "Apartment Charging",
+      "summary": "Canada's proposed budget renews the Zero-Emission Vehicle Infrastructure Program with about $587 million CAD, inside a larger plan for more than 55,000 chargers. Charging-industry groups say the money has to reach condo and apartment buildings, not only highway fast chargers, because those residents still have the hardest time plugging in where they park.",
+      "url": "https://electrek.co/2026/11/12/latest-canadian-budget-packs-funding-for-55000-new-ev-chargers/",
+      "weekOf": "2026-11-15"
+    },
+    {
+      "slug": "mercedes-ev-charging-network-hit-100-locations-after-3-years-in-the-u-s",
+      "title": "Mercedes' EV charging network hit 100 locations after 3 years in the U.S.",
+      "date": "2026-11-10",
+      "source": "InsideEVs",
+      "category": "Charging Networks",
+      "summary": "Mercedes-Benz High-Power Charging now has 100 sites and nearly 1,000 ports in the U.S. and British Columbia, and only about 7 percent of locations are still CCS-only. Sessions that start on the first try are above 90 percent, and posted prices run about $0.35 to $0.60 per kWh, which is the rate drivers pay when they cannot charge at home.",
+      "url": "https://insideevs.com/news/814999/mercedes-benz-high-powered-charging-us-three-years-100-stations/",
+      "weekOf": "2026-11-15"
+    },
+    {
+      "slug": "ev-chargers-in-flats-the-right-to-plug-country-by-country",
+      "title": "EV chargers in flats: the right to plug, country by country",
+      "date": "2026-11-09",
+      "source": "Voltaback",
+      "category": "Right-to-Charge Laws",
+      "summary": "In much of the EU, an apartment owner or tenant can now install a charger on their own parking space with notice rather than a vote of the other owners, after member states were due to transpose the buildings directive by May 2026. England still has no such right, so a leaseholder needs the freeholder's consent, and a consultation on an \"ability to charge\" stays open until December 16.",
+      "url": "https://www.voltaback.com/en/blog/ev-charger-flats-apartments/",
+      "weekOf": "2026-11-15"
+    },
+    {
+      "slug": "esb-increasing-its-public-ev-charging-rates-again",
+      "title": "ESB increasing its public EV charging rates again",
+      "date": "2026-11-04",
+      "source": "RTÉ",
+      "category": "Charging Networks",
+      "summary": "Ireland's largest public charging network raised prices again on November 2, citing wholesale electricity costs, the second increase this year. Pay-as-you-go app rates are now 70 cents per kWh on standard chargers and 83 cents on fast chargers, so drivers who cannot charge at home pay the full increase unless they switch to an off-peak subscription.",
+      "url": "https://www.rte.ie/news/business/2026/1104/1597945-esb-public-charger-prices/",
+      "weekOf": "2026-11-15"
+    },
+    {
+      "slug": "evgo-opens-its-first-tesla-superchargers-with-hundreds-more-planned",
+      "title": "EVgo opens its first Tesla Superchargers, with hundreds more planned",
+      "date": "2026-11-06",
+      "source": "Electrek",
+      "category": "Charging Networks",
+      "summary": "EVgo opened a 12-stall Supercharger in a Chicago grocery-store lot, with Magic Dock plugs so both NACS and CCS cars can charge without a personal adapter. It is the first of hundreds of stalls the company plans to add, which gives drivers who cannot charge at home another fast-charging option that shows up in Tesla navigation.",
+      "url": "https://electrek.co/2026/11/06/evgo-opens-its-first-tesla-superchargers-with-hundreds-more-planned/",
+      "weekOf": "2026-11-08"
+    },
+    {
+      "slug": "major-ev-charging-rollout-underway-at-254-apartment-building-in-canberra",
+      "title": "Major EV charging rollout underway at 254-apartment building in Canberra",
+      "date": "2026-11-04",
+      "source": "The Driven",
+      "category": "Apartment Charging",
+      "summary": "Nox Energy is fitting a 254-apartment building in Canberra with shared charging infrastructure, and more than 90 residents have already paid to add a smart socket at their own parking space. The install is part of an ARENA-backed program that aims to put nearly 2,000 of those sockets in apartment buildings, so residents can plug in without a building-wide electrical rebuild.",
+      "url": "https://thedriven.io/2026/11/04/major-ev-charging-rollout-underway-at-254-apartment-building-in-canberra/",
+      "weekOf": "2026-11-08"
+    },
+    {
+      "slug": "pennsylvania-is-way-ahead-on-nevi-charging-with-another-37-million-for-public-po",
+      "title": "Pennsylvania is way ahead on NEVI charging, with another $37 million for public ports",
+      "date": "2026-11-03",
+      "source": "Electrek",
+      "category": "Curbside Charging",
+      "summary": "Pennsylvania is putting $37 million in federal NEVI funding toward 515 new public charging ports in the Philadelphia region, including 157 on-street Level 2 ports from It's Electric and 62 more curbside ports from Voltpost. Those are the plugs that matter for drivers without a driveway, though construction is still ahead and they are not open yet.",
+      "url": "https://electrek.co/2026/11/03/pennsylvania-is-way-ahead-on-nevi-charging-now-comes-another-37m/",
+      "weekOf": "2026-11-08"
+    },
+    {
+      "slug": "state-of-walmart-ev-charging-november-2026-update",
+      "title": "State of Walmart EV Charging: November 2026 Update",
+      "date": "2026-11-03",
+      "source": "EVChargingStations.com",
+      "category": "Charging Networks",
+      "summary": "Walmart's fast-charging network reached 132 sites and 1,108 stalls by the end of October, and every 400 kW charger has both a CCS1 plug and a NACS plug. Average pricing is about $0.47 per kWh on peak and $0.29 off peak, a useful benchmark for drivers who have to fast-charge because they cannot plug in at home.",
+      "url": "https://evchargingstations.com/chargingnews/walmart-ev-charging-november-2026/",
+      "weekOf": "2026-11-08"
+    },
+    {
+      "slug": "thousands-of-public-ev-chargers-are-coming-but-they-could-be-unusable",
+      "title": "Thousands of public EV chargers are coming, but they could be unusable",
+      "date": "2026-11-02",
+      "source": "ABC News",
+      "category": "Curbside Charging",
+      "summary": "Australia's Accelerating EV Charging Program is set to put about 14,000 chargers on power poles in dense neighborhoods where residents lack off-street parking, with the first installs expected from March 2027. Installers are not required to get EV-only parking, and chargers without a dedicated bay are often blocked by gas cars, so a pole on your street is not the same as a guaranteed overnight spot.",
+      "url": "https://www.abc.net.au/news/science/2026-11-02/kerbside-electric-vehicle-ev-charger-rollout/107301990",
+      "weekOf": "2026-11-08"
+    },
+    {
+      "slug": "nsw-apartment-owners-get-a-right-to-install-an-ev-charger-but-not-yet",
+      "title": "NSW apartment owners get a right to install an EV charger, but not yet",
+      "date": "2026-10-28",
+      "source": "Volts & Bots",
+      "category": "Right-to-Charge Laws",
+      "summary": "NSW has passed a law that will stop a strata committee from unreasonably blocking an owner who wants an EV charger on their own apartment lot, including when the work touches common property. The charging rules are signed into law but not in force until an official start date is set, and a renter still needs the apartment owner to make the request.",
+      "url": "https://voltsandbots.com/charging/nsw-strata-right-to-charge-ev-chargers",
+      "weekOf": "2026-11-08"
+    },
+    {
+      "slug": "rivian-adventure-network-adds-10-sites-112-stalls-q3-2026-report",
+      "title": "Rivian Adventure Network Adds 10 Sites, 112 Stalls: Q3 2026 Report",
+      "date": "2026-10-30",
+      "source": "EVChargingStations.com",
+      "category": "Charging Networks",
+      "summary": "Rivian's fast-charging network grew to 165 sites and 1,185 stalls in Q3, and nearly 98% of its sites are now open to non-Rivian EVs, with NACS plugs at about 59% of locations. For drivers who rely on public fast charging, that's another large, highly rated network they can use without owning a Rivian.",
+      "url": "https://evchargingstations.com/chargingnews/rivian-adventure-network-q3-2026/",
+      "weekOf": "2026-11-01"
+    },
+    {
+      "slug": "arena-backs-alchemy-charge-with-2-million-to-unlock-home-ev-charging-for-apartme",
+      "title": "ARENA backs Alchemy Charge with $2 million to unlock home EV charging for apartment residents",
+      "date": "2026-10-28",
+      "source": "Alchemy Charge",
+      "category": "Apartment Charging",
+      "summary": "Australia's renewable energy agency is co-funding a $7.4 million national Strata Assist program to tackle the approval, installation, and cost hurdles that stall apartment charging projects. Its digital platform, due February 2027, gives residents, landlords, and strata managers one shared path to quotes and approvals.",
+      "url": "https://www.alchemycharge.com.au/documents/strata-assist-media-release-28-october-2026.pdf",
+      "weekOf": "2026-11-01"
+    },
+    {
+      "slug": "tesla-supercharger-prices-are-up-15-in-the-last-year",
+      "title": "Tesla Supercharger Prices Are Up 15% in the Last Year",
+      "date": "2026-10-23",
+      "source": "Not a Tesla App",
+      "category": "Charging Networks",
+      "summary": "Non-member Supercharging in the US now averages about $0.569/kWh, up 15% in a year, while members pay Tesla-owner rates averaging about $0.396/kWh. Drivers without home charging who Supercharge often should check whether a membership pays for itself.",
+      "url": "https://www.notateslaapp.com/news/4885/tesla-supercharger-prices-are-up-15-in-the-last-year",
+      "weekOf": "2026-11-01"
+    },
+    {
+      "slug": "making-regional-ev-charging-easier-with-pole-mounted-chargers",
+      "title": "Making regional EV charging easier with pole-mounted chargers",
+      "date": "2026-10-22",
+      "source": "Wagga Wagga City Council",
+      "category": "Curbside Charging",
+      "summary": "Five EV chargers have been mounted on existing utility poles across Wagga Wagga's CBD in an ARENA-funded kerbside charging trial with EVX and Essential Energy. Reusing poles already on the street is a fast, low-cost way to give drivers without driveways a place to plug in.",
+      "url": "https://news.wagga.nsw.gov.au/news-articles/2026/october-2026/making-regional-ev-charging-easier-with-pole-mounted-chargers",
+      "weekOf": "2026-11-01"
+    },
+    {
+      "slug": "expanding-electric-vehicle-charging-access-for-tenants-and-leaseholders",
+      "title": "Expanding electric vehicle charging access for tenants and leaseholders",
+      "date": "2026-10-21",
+      "source": "GOV.UK",
+      "category": "Right-to-Charge Laws",
+      "summary": "The UK government opened a consultation on an 'ability to charge' that would require landlords and freeholders to give tenants and leaseholders timely permission to install charge points at their off-street spaces. It's a step toward right-to-charge protections for renters and flat owners, alongside existing grants of up to £500.",
+      "url": "https://www.gov.uk/government/consultations/expanding-electric-vehicle-charging-access-for-tenants-and-leaseholders/expanding-electric-vehicle-charging-access-for-tenants-and-leaseholders",
+      "weekOf": "2026-11-01"
+    },
+    {
+      "slug": "a-parking-giant-with-5-700-sites-is-taking-on-apartment-ev-charging",
+      "title": "A parking giant with 5,700 sites is taking on apartment EV charging",
+      "date": "2026-10-20",
+      "source": "Electrek",
+      "category": "Apartment Charging",
+      "summary": "LAZ Parking and EverCharge launched a multifamily charging service that shares a building's existing power across cars, supporting up to five times as many ports without a costly electrical upgrade. That removes one of the biggest reasons apartment and condo buildings say no to resident chargers.",
+      "url": "https://electrek.co/2026/10/20/a-parking-giant-with-5700-sites-is-taking-on-apartment-ev-charging/",
+      "weekOf": "2026-11-01"
+    },
+    {
+      "slug": "seattle-plans-200-curbside-ev-charging-stations-and-you-can-request-one",
+      "title": "Seattle plans 200 curbside EV charging stations – and you can request one",
+      "date": "2026-10-22",
+      "source": "Electrek",
+      "category": "Curbside Charging",
+      "summary": "Seattle City Light and SDOT have opened resident applications for up to 200 new public curbside Level 2 chargers priced at $0.21/kWh, prioritizing neighborhoods dominated by apartments and street parking. Apartment renters and street-parked EV owners can now request a charger directly on their block through fall 2027.",
+      "url": "https://electrek.co/2026/10/22/seattle-plans-200-curbside-ev-charging-stations-and-you-can-request-one/",
+      "weekOf": "2026-10-27"
+    },
+    {
+      "slug": "pdc-approves-expansion-of-curbside-ev-charging-prioritizes-neighborhoods-with-ta",
+      "title": "PDC approves expansion of curbside EV charging, prioritizes neighborhoods with taxi and rideshare drivers",
+      "date": "2026-10-20",
+      "source": "Citizen Portal",
+      "category": "Curbside Charging",
+      "summary": "New York City's Public Design Commission unanimously approved a citywide rollout of roughly 600 new Level 2 curbside EV charging plugs operated by It's Electric. The expansion specifically targets high-density residential neighborhoods where apartment dwellers and rideshare drivers lack off-street parking.",
+      "url": "https://citizenportal.ai/articles/11348747/new-york/new-york-county/new-york-city/new-york-city-public-design-commission/pdc-approves-expansion-of-curbside-ev-charging-prioritizes-neighborhoods-with-taxi-and-rideshare-drivers",
+      "weekOf": "2026-10-27"
+    },
+    {
+      "slug": "tesla-opens-four-california-v4-supercharger-sites-with-ccs1-cables-including-31",
+      "title": "Tesla opens four California V4 Supercharger sites with CCS1 cables, including 31 stalls in Long Beach",
+      "date": "2026-10-20",
+      "source": "ChargerFeed",
+      "category": "Charging Networks",
+      "summary": "Tesla has opened four high-capacity V4 Supercharger hubs in Long Beach, Campbell, San Marcos, and San Ramon equipped with both NACS (J3400) and built-in CCS1 connectors. EV drivers without home charging can plug in any CCS1 or NACS electric car at these 99 new fast-charging stalls without needing an adapter.",
+      "url": "https://chargerfeed.com/article/tesla-v4-superchargers-ccs1-long-beach-campbell-san-marcos-san-ramon-october-2026",
+      "weekOf": "2026-10-27"
+    },
+    {
+      "slug": "nsw-right-to-charge-law-passes-for-apartment-ev-owners",
+      "title": "NSW Right to Charge Law Passes for Apartment EV Owners",
+      "date": "2026-10-16",
+      "source": "Zecar",
+      "category": "Right-to-Charge Laws",
+      "summary": "New South Wales Parliament passed landmark right-to-charge reforms under the Strata Schemes Legislation Amendment Bill, barring apartment strata committees from unreasonably blocking resident EV charger installations. Committees now have a strict three-month deadline to respond to a resident's installation notice or approval is granted automatically.",
+      "url": "https://zecar.com/reviews/nsw-right-to-charge-law-passes-parliament",
+      "weekOf": "2026-10-27"
+    },
+    {
+      "slug": "the-district-launches-multifamily-electric-vehicle-charging-assistance-program",
+      "title": "The District Launches Multifamily Electric Vehicle Charging Assistance Program",
+      "date": "2026-10-15",
+      "source": "DC Department of Energy & Environment",
+      "category": "Apartment Charging",
+      "summary": "Washington, DC launched a $1 million Multifamily EV Charging Assistance Program with Catalyst Mobility to fund Level 1 and Level 2 chargers at or within a quarter-mile of apartment and condo buildings. The program covers up to 80% of installation costs for publicly accessible stations and up to 60% for resident-only apartment parking lots.",
+      "url": "https://doee.dc.gov/release/district-launches-multifamily-electric-vehicle-charging-assistance-program",
+      "weekOf": "2026-10-27"
+    },
+    {
+      "slug": "a-charging-network-built-around-ccs-plugs-is-adding-500-tesla-style-connectors-b",
+      "title": "A charging network built around CCS plugs is adding 500 Tesla style connectors by year end",
+      "date": "2026-10-13",
+      "source": "GCN",
+      "category": "Charging Networks",
+      "summary": "EVgo is accelerating its native NACS (SAE J3400) connector rollout to exceed 500 stalls across more than 25 states by the end of 2026, targeting major urban metro areas including Chicago, San Francisco, Dallas, and Austin. For city EV drivers relying on public fast chargers, dual-connector stations mean both NACS and CCS vehicles can fast-charge without carrying extra adapters.",
+      "url": "https://gcn.com/charging-network-built-around-ccs-plugs/22399/",
+      "weekOf": "2026-10-27"
+    }
+  ]
+}
