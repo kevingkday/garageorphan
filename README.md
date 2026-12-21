@@ -10,10 +10,10 @@
 `garageorphan.com` is a high-conversion, zero-build single-page web portal engineered for rapid deployment to **Cloudflare Pages**. It is crafted with semantic HTML5, modern Tailwind CSS, and vanilla JavaScript with zero heavy framework overhead.
 
 ### Key Features
-* **Top Notice & Acquisition Bar:** Category domain availability notice linked to a modal dialog for domain acquisition or strategic partnerships.
+* **Guides:** Evergreen pages for apartment and condo charging, right-to-charge rules in British Columbia, Ontario, and California, street parking, and a directory of organizations.
 * **Hero Section:** High-impact technical slate aesthetic with electric emerald and cyan gradients, value proposition, and key urban EV statistics.
 * **Dynamic Curated Gear Grid (`products.json`):** Data-driven product showcase (`#gear`) automatically populated from [`products.json`](./products.json) so **GrokBot** can discover and append new Amazon products while preserving your affiliate links.
-* **Dynamic Garage Orphan News Feed (`news.json`):** Live news and policy section (`#news`) automatically populated from [`news.json`](./news.json) using the same setup as `CanadianCaptive-Cloudflare`.
+* **News feed and archive:** The homepage section (`#news`) shows the current [`news.json`](./news.json). [`news-archive.json`](./news-archive.json) keeps every past week as its own page under `/news`. See [`GROKBOT.md`](./GROKBOT.md).
 * **Interactive Lead Capture Form:** HOA & landlord Right-to-Charge proposal kit with client-side validation, loading spinner, and simulated or real webhook dispatch.
 * **Quick-Reference FAQ Accordion:** ARIA-compliant expandable answers addressing garage orphan realities, Right-to-Charge laws, 120V trickle charging, and P2P driveway charging networks.
 * **Security & Performance:** Native Cloudflare Pages `_headers` with strict security policies and 5-minute cache revalidation on JSON feeds.
@@ -59,5 +59,5 @@ Replace `"YOUR_WEBHOOK_URL_HERE"` with your Zapier, Make, Formspree, Discord, or
 ### 2. Updating Affiliate Links
 Open [`products.json`](./products.json) and look for any product with `"affiliateUrl": ""`. Paste your `https://link.amazon/...` or `https://amzn.to/...` affiliate link into `"affiliateUrl"`. Until `"affiliateUrl"` is filled in, the card automatically falls back to `"amazonUrl"`.
 
-### 3. Contact & Domain Inquiry
-All contact email triggers are wired to `inquire@garageorphan.com`. Update this address as needed.
+### 3. Contact
+Guide corrections, partnerships, and gear testing go to `inquire@garageorphan.com`. The proposal form posts to `/api/contact` on the Worker, which emails the request. The consent checkbox on that form is unticked until the visitor ticks it.

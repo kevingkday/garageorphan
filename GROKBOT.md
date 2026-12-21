@@ -33,8 +33,21 @@ Requirements:
      "summary": "2-sentence plain-English summary explaining why this matters to apartment or street-parked EV drivers.",
      "url": "https://direct-url-to-article"
    }
-4. Commit and open a PR or push directly to `news.json`.
+4. Commit `news.json` together with `news-archive.json`. Do not commit a news update that changes only `news.json`.
+5. Keep every past week. From the repository root, run: node scripts/sync-news-archive.mjs
+   The script adds any article URL in `news.json` that is not already in `news-archive.json`. It does not delete older articles, and it does not overwrite a summary that was already archived. Each new article gets a stable slug. The site serves that summary at https://garageorphan.com/news/{slug} and lists it in sitemap.xml.
+6. Do not edit `products.json` as part of a news-only update, and do not put the six new headlines only on the homepage. If the archive file is not updated, those summaries disappear on the following Sunday when `news.json` is replaced.
 ```
+
+## How the news archive stays current
+
+`news.json` is still the current week only. The homepage reads it and shows those six cards. `news-archive.json` is the permanent copy.
+
+- Shape of an archived article: the `news.json` fields, plus `slug` (kebab-case, never reused for a different URL) and `weekOf` (the `lastUpdated` date of the week it was first archived).
+- The Worker reads `news-archive.json` and renders `/news` and `/news/{slug}`. Those pages include GarageOrphan's own `summary` and a link to the original article. They are listed in the sitemap the Worker serves at `/sitemap.xml`.
+- Sunday update: replace `news.json`, run `node scripts/sync-news-archive.mjs`, and commit both files. Running the script again is safe; a URL already in the archive is skipped.
+- To rebuild the archive from git history (only if the file was lost): `node scripts/sync-news-archive.mjs --rebuild-from-git`. Do not use that for a normal Sunday update.
+- `node scripts/sync-news-archive.mjs --check` exits with an error if `news.json` has a URL the archive does not.
 
 ---
 

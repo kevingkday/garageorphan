@@ -1,4 +1,5 @@
 import { EmailMessage } from "cloudflare:email";
+import { routeGet } from "./lib/route.js";
 
 function buildRawMimeEmail({ fromName, fromEmail, toEmail, replyTo, subject, textBody, htmlBody }) {
   const domain = fromEmail.split("@")[1] || "kevinday.ca";
@@ -109,6 +110,7 @@ export default {
           const residentType = (body.residentType || "Not specified").trim();
           const location = (body.location || "Not specified").trim();
           const buildingSize = (body.buildingSize || "Not specified").trim();
+          const privacyConsent = body.privacyConsent === true ? "Yes" : "Not confirmed";
 
           subject = `[GarageOrphan.com] HOA Proposal Kit Request - ${submitterName} (${location})`;
           textBody = [
@@ -119,6 +121,7 @@ export default {
             `Living Situation: ${residentType}`,
             `City & State: ${location}`,
             `Building Parking Spots: ${buildingSize}`,
+            `Privacy consent: ${privacyConsent}`,
             `Submitted At: ${timestamp}`
           ].join("\r\n");
 
@@ -135,6 +138,7 @@ export default {
                   <tr><td style="padding: 8px 0; border-bottom: 1px solid #f1f5f9; font-weight: bold;">Living Situation</td><td style="padding: 8px 0; border-bottom: 1px solid #f1f5f9;">${escapeHtml(residentType)}</td></tr>
                   <tr><td style="padding: 8px 0; border-bottom: 1px solid #f1f5f9; font-weight: bold;">City &amp; State</td><td style="padding: 8px 0; border-bottom: 1px solid #f1f5f9;">${escapeHtml(location)}</td></tr>
                   <tr><td style="padding: 8px 0; border-bottom: 1px solid #f1f5f9; font-weight: bold;">Building Parking Spots</td><td style="padding: 8px 0; border-bottom: 1px solid #f1f5f9;">${escapeHtml(buildingSize)}</td></tr>
+                  <tr><td style="padding: 8px 0; border-bottom: 1px solid #f1f5f9; font-weight: bold;">Privacy consent</td><td style="padding: 8px 0; border-bottom: 1px solid #f1f5f9;">${escapeHtml(privacyConsent)}</td></tr>
                   <tr><td style="padding: 8px 0; font-weight: bold;">Submitted At</td><td style="padding: 8px 0;">${escapeHtml(timestamp)}</td></tr>
                 </table>
               </div>
@@ -170,6 +174,11 @@ export default {
           }
         });
       }
+    }
+
+    if (request.method === "GET" || request.method === "HEAD") {
+      const routed = await routeGet(request, env);
+      if (routed) return routed;
     }
 
     return env.ASSETS.fetch(request);

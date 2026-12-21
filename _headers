@@ -13,3 +13,21 @@
 
 /products.json
   Cache-Control: public, max-age=300, must-revalidate
+
+/news-archive.json
+  Cache-Control: public, max-age=300, must-revalidate
+
+/robots.txt
+  Cache-Control: public, max-age=3600
+
+/og-image.png
+  Cache-Control: public, max-age=86400
+
+/guides/*
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/privacy/*
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/terms/*
+  Cache-Control: public, max-age=3600, must-revalidate
