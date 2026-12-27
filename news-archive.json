@@ -1,6 +1,66 @@
 {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-27",
   "articles": [
+    {
+      "slug": "ev-charger-trial-for-homes-without-driveways",
+      "title": "EV charger trial for homes without driveways",
+      "date": "2026-12-24",
+      "source": "BBC News",
+      "category": "Curbside Charging",
+      "summary": "Sheffield City Council approved a year-long trial of up to 200 pavement channels that let residents without driveways run a charging cable from home to a car parked at the kerb without creating a trip hazard. With about 40% of Sheffield households lacking off-street parking, the pilot tests a cheaper home-charging route for street-parked EV drivers, though householders would pay most of the roughly £1,900 installation cost.",
+      "url": "https://www.bbc.co.uk/news/articles/c5wyy93megy0o",
+      "weekOf": "2026-12-27"
+    },
+    {
+      "slug": "looking-beyond-uptime-public-ev-charging-success-rate-still-too-low",
+      "title": "Looking Beyond Uptime: Public EV Charging Success Rate Still Too Low",
+      "date": "2026-12-23",
+      "source": "EV Charging Stations",
+      "category": "Charging Reliability",
+      "summary": "Re-analysing California Energy Commission field data, the author estimates that only about 85% of DC fast-charging attempts succeed, falling to about 75% when Tesla is excluded, once broken and inaccessible chargers are counted. For apartment and street-parked drivers who depend on public fast chargers, headline uptime figures can overstate how often a charging stop actually works.",
+      "url": "https://evchargingstations.com/chargingnews/public-ev-charging-issues/",
+      "weekOf": "2026-12-27"
+    },
+    {
+      "slug": "canada-added-1-500-fast-charging-ports-in-2026-as-use-holds-steady-report",
+      "title": "Canada added 1,500 fast-charging ports in 2026 as use holds steady: report",
+      "date": "2026-12-22",
+      "source": "Electric Autonomy Canada",
+      "category": "Charging Networks",
+      "summary": "Asset Market data show Canada reached 9,674 public DC fast-charging ports by Nov. 30, a net gain of 1,520 (18.4%) this year, with Quebec, Ontario and B.C. accounting for 88% of the new ports. A growing fast-charging network gives Canadian EV drivers without home charging more places to top up, though the new ports are concentrated in three provinces.",
+      "url": "https://electricautonomy.ca/charging/public-charging/2026-12-22/canada-added-1500-charging-ports/",
+      "weekOf": "2026-12-27"
+    },
+    {
+      "slug": "australian-apartment-ev-charging-rollout-hits-1-000-installations-six-months-ahe",
+      "title": "Australian apartment EV charging rollout hits 1,000 installations, six months ahead of schedule",
+      "date": "2026-12-21",
+      "source": "The Driven",
+      "category": "Apartment Charging",
+      "summary": "NOX Energy has installed its 1,000th apartment charging point under an ARENA-backed project for strata residents and now expects to install 3,000 by September 2028. Its managed smart sockets work within a building's existing electrical capacity, showing apartment owners a lower-cost path to overnight charging in their own parking space.",
+      "url": "https://thedriven.io/2026/12/21/charging-has-become-part-of-living-strata-building-charge-point-operator-reaches-first-1000-plugs/",
+      "weekOf": "2026-12-27"
+    },
+    {
+      "slug": "andy-burnham-told-to-introduce-public-and-home-ev-charging-change-within-6-month",
+      "title": "Andy Burnham told to introduce public and home EV charging change within 6 months",
+      "date": "2026-12-19",
+      "source": "Birmingham Live",
+      "category": "Charging Costs",
+      "summary": "The UK Transport Committee urged the government to equalise VAT on public EV charging, currently 20%, with the 5% charged on domestic electricity, and to review barriers to cross-pavement charging. The gap matters most to drivers without off-street parking, who rely on public chargers and pay more per charge than people who can plug in at home.",
+      "url": "https://www.birminghammail.co.uk/motoring/motoring-news/andy-burnham-told-introduce-public-35051042",
+      "weekOf": "2026-12-27"
+    },
+    {
+      "slug": "hoas-receive-an-additional-liability-shield-for-ev-charging-stations",
+      "title": "HOAs receive an additional liability shield for EV charging stations",
+      "date": "2026-12-14",
+      "source": "firsttuesday Journal",
+      "category": "Right-to-Charge Laws",
+      "summary": "California SB 1267, effective January 1, 2027, makes each owner of an EV charging station in an HOA responsible for losses from its use in common or exclusive-use common areas, while the installer is responsible for installation. Clearer liability rules may ease board concerns about approving chargers, which matters to condo owners who need association sign-off to charge where they park.",
+      "url": "https://journal.firsttuesday.us/hoas-receive-an-additional-liability-shield-for-ev-charging-stations/102915/",
+      "weekOf": "2026-12-27"
+    },
     {
       "slug": "connecticut-just-turned-its-lampposts-into-ev-chargers",
       "title": "Connecticut just turned its lampposts into EV chargers",
