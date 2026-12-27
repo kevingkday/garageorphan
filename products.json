@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-27",
   "products": [
     {
       "id": "a2z-typhoon-pro-nacs-to-ccs-adapter",
@@ -570,6 +570,44 @@
       "image": "https://m.media-amazon.com/images/I/41nAJdS7vBL._AC_.jpg",
       "imageAlt": "Parkworld 4-foot NEMA TT-30P to 14-50R EV charging adapter cord",
       "dateAdded": "2026-12-20"
+    },
+    {
+      "id": "econour-windshield-snow-ice-cover",
+      "title": "EcoNour Windshield Cover for Ice and Snow",
+      "badge": "❄️ Winter Essential",
+      "badgeStyle": "blue",
+      "spec": "69\" x 42\" Universal",
+      "icon": "cover",
+      "summary": "Street-parked EVs have no garage to keep frost and snow off the glass, and scraping ice in the cold wastes time and battery-powered heat. This 600D oxford cover shields the windshield and wipers overnight and is held by door flaps and mirror straps, then folds into a pouch for the trunk.",
+      "features": [
+        "Covers the windshield and wiper blades on most cars and SUVs",
+        "Side flaps tuck into the doors and elastic straps loop the mirrors to resist wind"
+      ],
+      "asin": "B07K6YKZBK",
+      "amazonUrl": "https://www.amazon.com/dp/B07K6YKZBK",
+      "affiliateUrl": "https://www.amazon.com/dp/B07K6YKZBK?tag=garageorphan-20",
+      "image": "https://m.media-amazon.com/images/I/81dKdw+VuML._AC_SL1500_.jpg",
+      "imageAlt": "EcoNour windshield cover for ice and snow on a car front window",
+      "dateAdded": "2026-12-27"
+    },
+    {
+      "id": "astroai-extendable-snow-brush-ice-scraper",
+      "title": "AstroAI 46\" Extendable 3-in-1 Snow Brush & Ice Scraper",
+      "badge": "🧹 Curbside Snow Kit",
+      "badgeStyle": "slate",
+      "spec": "36.8\"–45.9\" Extendable",
+      "icon": "shield",
+      "summary": "When snow piles up around a car parked on the street, clearing the windshield, roof, and lights quickly matters before a charging trip or commute. This extendable 3-in-1 tool combines a soft brush, detachable ice scraper, and squeegee, and breaks down into three sections with a storage bag for the trunk.",
+      "features": [
+        "Telescoping aluminum pole with a 180° pivoting brush head",
+        "Cold-resistant bristles that won't scratch glass, paint, or window tint"
+      ],
+      "asin": "B08P6R4RCB",
+      "amazonUrl": "https://www.amazon.com/dp/B08P6R4RCB",
+      "affiliateUrl": "https://www.amazon.com/dp/B08P6R4RCB?tag=garageorphan-20",
+      "image": "https://m.media-amazon.com/images/I/61vFFhwUarL._AC_SL1500_.jpg",
+      "imageAlt": "AstroAI extendable 3-in-1 snow brush and ice scraper for car windshields",
+      "dateAdded": "2026-12-27"
     }
   ]
 }

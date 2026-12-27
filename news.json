@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-27",
   "articles": [
     {
-      "title": "Connecticut just turned its lampposts into EV chargers",
-      "date": "2026-12-18",
-      "source": "Electrek",
+      "title": "EV charger trial for homes without driveways",
+      "date": "2026-12-24",
+      "source": "BBC News",
       "category": "Curbside Charging",
-      "summary": "Voltpost has deployed its pole-mounted Voltpost Air Level 2 EV chargers on existing street lampposts across nine Connecticut communities, including New Haven, Bridgeport, and Stamford. Retrofitting lampposts avoids costly trenching and new utility poles, bringing practical curbside charging directly to street-parked drivers.",
-      "url": "https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/"
+      "summary": "Sheffield City Council approved a year-long trial of up to 200 pavement channels that let residents without driveways run a charging cable from home to a car parked at the kerb without creating a trip hazard. With about 40% of Sheffield households lacking off-street parking, the pilot tests a cheaper home-charging route for street-parked EV drivers, though householders would pay most of the roughly £1,900 installation cost.",
+      "url": "https://www.bbc.co.uk/news/articles/c5wyy93megy0o"
     },
     {
-      "title": "Ionna Now Operates 2,000 DC Fast-Charging Stalls",
-      "date": "2026-12-18",
+      "title": "Looking Beyond Uptime: Public EV Charging Success Rate Still Too Low",
+      "date": "2026-12-23",
       "source": "EV Charging Stations",
+      "category": "Charging Reliability",
+      "summary": "Re-analysing California Energy Commission field data, the author estimates that only about 85% of DC fast-charging attempts succeed, falling to about 75% when Tesla is excluded, once broken and inaccessible chargers are counted. For apartment and street-parked drivers who depend on public fast chargers, headline uptime figures can overstate how often a charging stop actually works.",
+      "url": "https://evchargingstations.com/chargingnews/public-ev-charging-issues/"
+    },
+    {
+      "title": "Canada added 1,500 fast-charging ports in 2026 as use holds steady: report",
+      "date": "2026-12-22",
+      "source": "Electric Autonomy Canada",
       "category": "Charging Networks",
-      "summary": "The automaker-backed IONNA fast-charging network has crossed 2,000 operational DC fast-charging stalls across its expanding U.S. footprint. More high-power multi-stall hubs give apartment and street-parked EV drivers another reliable fast-charging alternative when home charging isn't available.",
-      "url": "https://evchargingstations.com/chargingnews/ionna-2000-dc-fast-charging/"
+      "summary": "Asset Market data show Canada reached 9,674 public DC fast-charging ports by Nov. 30, a net gain of 1,520 (18.4%) this year, with Quebec, Ontario and B.C. accounting for 88% of the new ports. A growing fast-charging network gives Canadian EV drivers without home charging more places to top up, though the new ports are concentrated in three provinces.",
+      "url": "https://electricautonomy.ca/charging/public-charging/2026-12-22/canada-added-1500-charging-ports/"
     },
     {
-      "title": "Hyundai EV Drivers Get Seamless Access To Over 20,000 Tesla Superchargers In Europe",
-      "date": "2026-12-18",
-      "source": "InsideEVs",
-      "category": "Charging Networks",
-      "summary": "Hyundai integrated more than 20,000 Tesla Superchargers directly into its Charge myHyundai platform, expanding seamless single-account access to over 287,000 DC fast chargers across 26 European countries. Unified app access reduces charging friction for urban EV drivers who rely on public fast-charging networks instead of a home charger.",
-      "url": "https://insideevs.com/news/819330/tesla-supercharger-europe-charge-myhyundai/"
-    },
-    {
-      "title": "Wawa now offers EV charging at 1 in 4 stores",
-      "date": "2026-12-17",
-      "source": "Electrek",
-      "category": "Charging Networks",
-      "summary": "Wawa has expanded EV charging to more than 300 convenience stores—one in four locations—totaling over 2,900 DC fast-charging stalls and 32 million charging sessions to date. Fast chargers at everyday neighborhood stops make quick top-ups easier for renters and condo residents who don't have overnight driveway charging.",
-      "url": "https://electrek.co/2026/12/17/wawa-now-offers-ev-charging-at-1-in-4-stores/"
-    },
-    {
-      "title": "Regulator approves 'EV charger tax' in bid to fast-track rollout",
-      "date": "2026-12-17",
-      "source": "ABC News",
-      "category": "Curbside Charging",
-      "summary": "Australia's energy market regulator (AEMC) approved a rule allowing electricity distribution networks to help fund and deploy up to 14,000 public and kerbside EV chargers by 2029, adding roughly $1 a year to typical household power bills over five years. The utility-backed rollout targets high-density neighborhoods and regional gaps where street-parked drivers lack off-street parking.",
-      "url": "https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134"
-    },
-    {
-      "title": "Renault and Tohmo bring vehicle-to-grid to French flats",
-      "date": "2026-12-14",
-      "source": "Automotive World",
+      "title": "Australian apartment EV charging rollout hits 1,000 installations, six months ahead of schedule",
+      "date": "2026-12-21",
+      "source": "The Driven",
       "category": "Apartment Charging",
-      "summary": "Renault Group and Tohmo launched Europe's first consumer vehicle-to-grid (V2G) bidirectional charging offer for apartment buildings in France. Allowing multi-unit residents to feed stored battery energy back to the grid while parked helps lower charging costs for city drivers who live in flats.",
-      "url": "https://www.automotiveworld.com/news/renault-and-tohmo-bring-vehicle-to-grid-to-french-flats/"
+      "summary": "NOX Energy has installed its 1,000th apartment charging point under an ARENA-backed project for strata residents and now expects to install 3,000 by September 2028. Its managed smart sockets work within a building's existing electrical capacity, showing apartment owners a lower-cost path to overnight charging in their own parking space.",
+      "url": "https://thedriven.io/2026/12/21/charging-has-become-part-of-living-strata-building-charge-point-operator-reaches-first-1000-plugs/"
+    },
+    {
+      "title": "Andy Burnham told to introduce public and home EV charging change within 6 months",
+      "date": "2026-12-19",
+      "source": "Birmingham Live",
+      "category": "Charging Costs",
+      "summary": "The UK Transport Committee urged the government to equalise VAT on public EV charging, currently 20%, with the 5% charged on domestic electricity, and to review barriers to cross-pavement charging. The gap matters most to drivers without off-street parking, who rely on public chargers and pay more per charge than people who can plug in at home.",
+      "url": "https://www.birminghammail.co.uk/motoring/motoring-news/andy-burnham-told-introduce-public-35051042"
+    },
+    {
+      "title": "HOAs receive an additional liability shield for EV charging stations",
+      "date": "2026-12-14",
+      "source": "firsttuesday Journal",
+      "category": "Right-to-Charge Laws",
+      "summary": "California SB 1267, effective January 1, 2027, makes each owner of an EV charging station in an HOA responsible for losses from its use in common or exclusive-use common areas, while the installer is responsible for installation. Clearer liability rules may ease board concerns about approving chargers, which matters to condo owners who need association sign-off to charge where they park.",
+      "url": "https://journal.firsttuesday.us/hoas-receive-an-additional-liability-shield-for-ev-charging-stations/102915/"
     }
   ]
 }
